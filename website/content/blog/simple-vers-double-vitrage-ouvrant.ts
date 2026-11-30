@@ -6,8 +6,8 @@ const post: Post = {
   "description": "Remplacer un simple vitrage par un double vitrage dans la même fenêtre ? La feuillure est trop fine : il faut un nouvel ouvrant. Explications et devis gratuit à Lyon.",
   "date": "2026-12-01",
   "publie": true,
-  "image": "/assets/services/mastic-fenetre.jpg",
-  "imageAlt": "Fenêtre ancienne en bois avec simple vitrage",
+  "image": "/assets/realisations/08-apres.jpg",
+  "imageAlt": "Double vitrage neuf posé dans une fenêtre PVC",
   "body": [
     { "p": "On me demande souvent de remplacer un simple vitrage par un double vitrage, en gardant la même fenêtre. Malheureusement, ce n'est presque jamais possible." },
     { "h2": "Le problème : la feuillure" },
