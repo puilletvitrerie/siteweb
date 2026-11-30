@@ -5,7 +5,7 @@ const post: Post = {
   "title": "Passer du simple au double vitrage : pourquoi il faut changer l'ouvrant",
   "description": "Remplacer un simple vitrage par un double vitrage dans la même fenêtre ? La feuillure est trop fine : il faut un nouvel ouvrant. Explications et devis gratuit à Lyon.",
   "date": "2026-12-01",
-  "publie": false,
+  "publie": true,
   "image": "/assets/services/mastic-fenetre.jpg",
   "imageAlt": "Fenêtre ancienne en bois avec simple vitrage",
   "body": [
