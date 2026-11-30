@@ -2,7 +2,38 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import BeforeAfterGallery from "@/components/BeforeAfterGallery";
-import { getPost, getPublishedPosts, formatDate, SHOW_DRAFTS, type Block } from "@/lib/blog";
+import { getPost, getPublishedPosts, formatDate, SHOW_DRAFTS, type Block, type Post } from "@/lib/blog";
+import { villesVisibles, type Ville } from "@/lib/villes";
+
+// Pages « Vitrier à [ville] » à proposer en bas d'un article : d'abord les villes citées
+// dans l'article, puis Lyon et Francheville (siège), 6 liens maximum.
+function texteDuBloc(b: Block): string {
+  if ("h2" in b) return b.h2;
+  if ("p" in b) return b.p;
+  if ("ul" in b) return b.ul.join(" ");
+  if ("galerie" in b) return b.galerie.map((g) => g.caption).join(" ");
+  if ("caption" in b) return b.caption ?? "";
+  return "";
+}
+
+function villesLiees(post: Post) {
+  const texte = [post.title, post.description, ...post.body.map(texteDuBloc)].join(" ").toLowerCase();
+  const villes = villesVisibles();
+  const citees = villes.filter((v) => {
+    const nom = v.nom.toLowerCase();
+    let i = texte.indexOf(nom);
+    while (i !== -1) {
+      const avant = texte[i - 1] ?? " ";
+      const apres = texte[i + nom.length] ?? " ";
+      if (!/\p{L}/u.test(avant) && !/\p{L}/u.test(apres)) return true;
+      i = texte.indexOf(nom, i + 1);
+    }
+    return false;
+  });
+  const toujours = ["lyon", "francheville"].map((s) => villes.find((v) => v.slug === s)).filter((v): v is Ville => v !== undefined);
+  const liste = [...citees.filter((v) => v.slug !== "lyon"), ...toujours];
+  return liste.filter((v, i) => liste.findIndex((w) => w.slug === v.slug) === i).slice(0, 6);
+}
 
 // Revérifié toutes les heures : un article validé apparaît tout seul le jour de sa date.
 export const revalidate = 3600;
@@ -99,7 +130,22 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
         )}
         <div style={{ fontSize: 17, lineHeight: 1.7 }}>{post.body.map(renderBlock)}</div>
 
-        <div style={{ marginTop: 40, background: "var(--color-ink)", color: "#fff", borderRadius: 18, padding: "26px 24px" }}>
+        <nav aria-label="Vitrier près de chez vous" style={{ marginTop: 40 }}>
+          <div style={{ fontSize: 18, fontWeight: 800, marginBottom: 10 }}>Vitrier près de chez vous</div>
+          <div className="flex flex-wrap gap-2">
+            {villesLiees(post).map((v) => (
+              <Link
+                key={v.slug}
+                href={`/vitrier/${v.slug}`}
+                style={{ border: "1px solid var(--color-line)", borderRadius: 999, padding: "8px 14px", fontSize: 15, fontWeight: 600 }}
+              >
+                Vitrier à {v.nom}
+              </Link>
+            ))}
+          </div>
+        </nav>
+
+        <div style={{ marginTop: 32, background: "var(--color-ink)", color: "#fff", borderRadius: 18, padding: "26px 24px" }}>
           <div style={{ fontSize: 22, fontWeight: 800 }}>Besoin d&apos;un vitrier à Lyon ?</div>
           <p style={{ color: "#d6d1c7", margin: "8px 0 18px" }}>Devis gratuit et sans engagement. Dépannage 7j/7.</p>
           <div className="flex flex-col sm:flex-row gap-3">
