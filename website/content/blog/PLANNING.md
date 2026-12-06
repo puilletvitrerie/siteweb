@@ -24,7 +24,7 @@ Règles de rédaction :
 | 8 | 2026-11-24 | La pose au mastic traditionnel sur les fenêtres anciennes | Validé (en ligne le 24/11) |
 | 9bis | 2026-12-01 | Passer du simple au double vitrage : pourquoi il faut changer l'ouvrant | Validé (en ligne le 01/12) |
 | 9 | 2026-12-01 | Miroir sur mesure : salle de bain, dressing, hall d'immeuble | Brouillon prêt, à relire |
-| 10 | 2026-12-08 | Chantier : remplacement d'un vitrage de 150 kg dans un hall d'immeuble | Brouillon prêt, à relire (ville à confirmer) |
+| 10 | 2026-12-08 | Chantier : remplacement d'un vitrage de 150 kg dans un hall d'immeuble | Brouillon prêt, à relire (ville : Rillieux-la-Pape, confirmée le 06/12) |
 | 11 | 2026-12-15 | Combien de temps pour remplacer un vitrage ? Les délais expliqués | Brouillon prêt, à relire |
 | 12 | 2026-12-22 | Vitrier miroitier à Lyon | Brouillon prêt, à relire |
 | 13 | 2026-12-29 | Verre armé : où on le trouve encore et par quoi le remplacer | Brouillon prêt, à relire |
