@@ -35,7 +35,7 @@ export default function AProposPage() {
     {
       icon: Clock,
       title: "Réactivité",
-      description: "Intervention en moins de 2 heures pour les urgences, 24h/24 et 7j/7.",
+      description: "Intervention en moins de 2 heures pour les urgences, 7j/7.",
       avis: [
         { text: "Sa réactivité est tout simplement impressionnante : demande de devis envoyée à 15h, reçu en 1h !", name: "Nawelle C." },
         { text: "Service impeccable ! Intervention ultra rapide et travail très soigné.", name: "Florian R." },
@@ -187,8 +187,9 @@ export default function AProposPage() {
                   <div className="space-y-2">
                     <p className="flex items-center gap-2">
                       <Clock className="h-5 w-5" />
-                      <span className="font-semibold">24h/24 - 7j/7</span>
+                      <span className="font-semibold">7j/7</span>
                     </p>
+                    <p className="text-sm text-gray-300">Du lundi au samedi 7h–20h, le dimanche 8h–19h</p>
                     <p className="text-sm text-gray-300">Pour toutes vos urgences vitrerie</p>
                     <p className="text-sm mt-4 text-gray-300">
                       <span className="font-semibold text-white">Zone d'intervention :</span><br />

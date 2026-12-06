@@ -116,7 +116,7 @@ export default function ServicesPage() {
         "Pose complète selon disponibilité des moyens",
         "Vitrages de grande dimension",
         "Respect des normes commerciales",
-        "Disponible 24h/24 et 7j/7",
+        "Disponible 7j/7",
       ],
     },
     {

@@ -34,7 +34,7 @@ export default function ContactPage() {
                   06 50 44 06 73
                 </a>
                 <p className="text-sm text-gray-600 mt-2">
-                  Disponible 24h/24 et 7j/7 pour les urgences
+                  Urgences 7j/7 : du lundi au samedi 7h–20h, le dimanche 8h–19h
                 </p>
               </div>
 

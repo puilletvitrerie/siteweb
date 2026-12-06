@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     template: "%s | Puillet Vitrerie",
   },
   description:
-    "Vitrier indépendant à Lyon et dans l'Est lyonnais. Remplacement de vitrages, doubles vitrages, miroirs sur mesure, portes vitrées. Devis gratuit, dépannage 7j/7.",
+    "Vitrier indépendant à Lyon et dans toute la métropole lyonnaise. Remplacement de vitrages, doubles vitrages, miroirs sur mesure, portes vitrées. Devis gratuit, dépannage 7j/7.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     siteName: "Puillet Vitrerie",
     title: "Vitrier à Lyon · Puillet Vitrerie",
     description:
-      "Remplacement de vitrages, doubles vitrages et miroirs à Lyon et dans l'Est lyonnais. Devis gratuit, dépannage 7j/7.",
+      "Remplacement de vitrages, doubles vitrages et miroirs à Lyon et dans toute la métropole lyonnaise. Devis gratuit, dépannage 7j/7.",
   },
 };
 

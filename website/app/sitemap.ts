@@ -2,8 +2,9 @@ import type { MetadataRoute } from "next";
 import { getPublishedPosts } from "@/lib/blog";
 import { villesVisibles } from "@/lib/villes";
 
-// Revérifié toutes les heures : un article validé apparaît tout seul le jour de sa date.
-export const revalidate = 3600;
+// Recalculé à chaque visite de Google : un article validé apparaît tout seul le jour de sa date
+// (avec un simple « revalidate », le plan du site restait figé à la date de la dernière mise en ligne).
+export const dynamic = "force-dynamic";
 
 const BASE = "https://www.puilletvitrerie.fr";
 
