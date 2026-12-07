@@ -137,6 +137,18 @@ export default async function VillePage({ params }: { params: Promise<{ ville: s
                 {bloc.p.map((para, i) => (
                   <p key={i} style={{ margin: "0 0 14px" }}>{para}</p>
                 ))}
+                {bloc.liens && bloc.liens.length > 0 && (
+                  <div style={{ margin: "4px 0 24px" }}>
+                    <div style={{ fontWeight: 700, fontSize: 15, marginBottom: 8 }}>Voir en photos :</div>
+                    <div className="flex flex-wrap gap-2">
+                      {bloc.liens.map((l) => (
+                        <Link key={l.href} href={l.href} style={{ border: "1px solid var(--color-line)", background: "#fff", borderRadius: 999, padding: "8px 14px", fontSize: 14, fontWeight: 600, color: "var(--color-ink)" }}>
+                          {l.label} →
+                        </Link>
+                      ))}
+                    </div>
+                  </div>
+                )}
               </section>
             ))}
           </div>
