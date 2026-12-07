@@ -12,6 +12,8 @@ export type Ville = {
   photo?: { src: string; alt: string };
   // Chantiers réellement réalisés dans cette ville (photos avant/après).
   chantiers?: { avant: string; apres: string; ratio: number; caption: string }[];
+  // Texte explicatif en bas de page (titre + paragraphes), lié à un vrai chantier de la ville.
+  texte?: { h2: string; p: string[] }[];
 };
 
 const R = (n: number, ratio: number, caption: string) => ({
@@ -129,11 +131,30 @@ export const VILLES: Ville[] = [
     cp: "69100",
     publie: true,
     intro:
-      "Juste à côté de Lyon, Villeurbanne fait partie des communes où j'interviens le plus souvent, notamment sur les portes vitrées d'immeuble. Je remplace le vitrage sans toucher à la menuiserie : en moins de 2 heures pour un simple vitrage en urgence, sous 24 à 72 heures pour un vitrage sur mesure.",
+      "Juste à côté de Lyon, Villeurbanne fait partie des communes où j'interviens le plus souvent, notamment sur les portes vitrées d'immeuble et les vitrages des parties communes. J'y ai récemment remplacé à l'identique trois vitrages armés imprimés fissurés sur une grande fenêtre d'immeuble. Je remplace le vitrage sans toucher à la menuiserie : en moins de 2 heures pour un simple vitrage en urgence, sous 24 à 72 heures pour un vitrage sur mesure.",
     voisines: ["Lyon 3e", "Lyon 6e", "Vaulx-en-Velin", "Bron", "Caluire-et-Cuire", "Décines-Charpieu"],
     chantiers: [
+      V("villeurbanne-arme-imprime", 475 / 1080, "Villeurbanne : 3 vitrages armés imprimés fissurés remplacés à l'identique"),
       R(2, 708 / 1300, "Villeurbanne : vitrage de porte d'entrée d'immeuble remplacé"),
       R(5, 609 / 1300, "Villeurbanne : vitrage de porte d'entrée d'immeuble remplacé"),
+    ],
+    texte: [
+      {
+        h2: "Verre armé imprimé : à quoi sert le grillage métallique ?",
+        p: [
+          "Le verre armé contient un treillis de fils d'acier, noyé dans la masse du verre au moment de sa fabrication. Son rôle : si le verre casse, le grillage retient les morceaux. Les éclats ne tombent pas et l'ouverture reste fermée en attendant le remplacement.",
+          "C'est pour cela qu'on le trouve encore dans beaucoup d'immeubles anciens, à Villeurbanne comme à Lyon : fenêtres de cage d'escalier, portes de hall et de cave, locaux vélos, verrières et puits de lumière. Il existe en petites et en grosses mailles.",
+          "Il est souvent imprimé : sa surface en relief laisse passer la lumière tout en brouillant la vue. Les parties communes restent lumineuses, sans qu'on voie à travers.",
+          "Le grillage retient les morceaux, mais il n'empêche pas les arêtes coupantes. Selon l'emplacement, un verre feuilleté peut être plus adapté : je vous présente les deux solutions sur place pour que vous choisissiez en connaissance de cause.",
+        ],
+      },
+      {
+        h2: "Remplacement à l'identique de 3 vitrages armés imprimés",
+        p: [
+          "À Villeurbanne, trois vitrages armés imprimés d'une grande fenêtre d'immeuble étaient fissurés. Je les ai remplacés à l'identique, avec le même grillage et le même relief, pour que la fenêtre garde son aspect d'origine et reste homogène avec les vitrages conservés. La menuiserie n'a pas été changée.",
+          "Vous avez un verre armé fendu ou cassé, dans une copropriété ou chez vous ? Envoyez-moi une photo et les dimensions, ou appelez-moi : je me déplace gratuitement pour le devis.",
+        ],
+      },
     ],
   },
   {

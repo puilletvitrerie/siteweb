@@ -129,6 +129,19 @@ export default async function VillePage({ params }: { params: Promise<{ ville: s
           </div>
         </div>
 
+        {v.texte && v.texte.length > 0 && (
+          <div style={{ fontSize: 17, lineHeight: 1.7, marginTop: 32, maxWidth: 760 }}>
+            {v.texte.map((bloc) => (
+              <section key={bloc.h2}>
+                <h2 style={{ fontSize: 24, fontWeight: 800, margin: "0 0 10px" }}>{bloc.h2}</h2>
+                {bloc.p.map((para, i) => (
+                  <p key={i} style={{ margin: "0 0 14px" }}>{para}</p>
+                ))}
+              </section>
+            ))}
+          </div>
+        )}
+
         {/* Liens vers toutes les autres pages de villes : aide Google à les découvrir et à les relier entre elles. */}
         <div style={{ ...card, marginTop: 32 }}>
           <h2 style={{ fontSize: 20, fontWeight: 800, margin: "0 0 12px" }}>Vitrier dans les autres villes où j&apos;interviens</h2>
