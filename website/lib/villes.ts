@@ -203,7 +203,10 @@ export const VILLES: Ville[] = [
     intro:
       "Juste au nord de Lyon, j'interviens à Caluire-et-Cuire pour les copropriétés et les particuliers. Je remplace les vitrages cassés à l'identique, y compris sur les menuiseries en bois avec parclose, sans changer la fenêtre : en moins de 2 heures pour un simple vitrage en urgence.",
     voisines: ["Lyon 4e", "Rillieux-la-Pape", "Sathonay-Camp", "Fontaines-sur-Saône", "Villeurbanne"],
-    chantiers: [R(14, 875 / 1000, "Caluire-et-Cuire : vitrage 4 mm remplacé avec parclose en bois sur la fenêtre d'un local poubelle")],
+    chantiers: [
+      R(14, 875 / 1000, "Caluire-et-Cuire : vitrage 4 mm remplacé avec parclose en bois sur la fenêtre d'un local poubelle"),
+      V("caluire-imposte", 795 / 1300, "Caluire-et-Cuire : vitre cassée de l'imposte cintrée au-dessus de la porte du hall d'un immeuble, remplacée"),
+    ],
   },
   {
     slug: "tassin-la-demi-lune",
