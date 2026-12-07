@@ -347,10 +347,11 @@ export const VILLES: Ville[] = [
     slug: "venissieux",
     nom: "Vénissieux",
     cp: "69200",
-    publie: false, // masquée tant qu\'il n\'y a pas de chantier réel dans cette ville
+    publie: true,
     intro:
-      "J'interviens à Vénissieux pour les particuliers, les commerces et les copropriétés, notamment pour les syndics et les régies : portes d'immeuble vandalisées, vitrages de parties communes, vitrines. Je me rends sur place en autonomie et j'envoie un devis détaillé HT/TTC.",
+      "J'interviens à Vénissieux pour les particuliers, les commerces et les copropriétés, notamment pour les syndics et les régies : portes d'immeuble vandalisées, vitrages de parties communes, vitrines, miroirs. Je me rends sur place en autonomie et j'envoie un devis détaillé HT/TTC.",
     voisines: ["Lyon 8e", "Saint-Fons", "Saint-Priest", "Bron", "Corbas", "Feyzin"],
+    chantiers: [V("venissieux-miroir-ascenseur", 1040 / 1300, "Vénissieux : miroir de cabine d'ascenseur remplacé")],
   },
   {
     slug: "saint-priest",
