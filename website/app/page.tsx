@@ -364,7 +364,7 @@ const COMMUNES = [
   "Villeurbanne", "Vaulx-en-Velin", "Bron", "Décines-Charpieu", "Meyzieu", "Rillieux-la-Pape", "Caluire-et-Cuire",
   "Tassin-la-Demi-Lune", "Craponne", "Francheville", "Saint-Genis-les-Ollières", "Écully", "Sainte-Foy-lès-Lyon",
   "Charbonnières-les-Bains", "Dardilly", "Limonest", "Champagne-au-Mont-d'Or", "Oullins", "Pierre-Bénite", "Saint-Fons",
-  "Vénissieux", "Saint-Priest", "Neuville-sur-Saône", "Villefranche-sur-Saône", "Montluel", "Bourgoin-Jallieu",
+  "Vénissieux", "Saint-Priest", "Saint-Bonnet-de-Mure", "Neuville-sur-Saône", "Villefranche-sur-Saône", "Montluel", "Bourgoin-Jallieu",
 ];
 const villeHref = (nom: string) => {
   const v = VILLES.find((x) => x.publie && x.nom === nom);

@@ -229,6 +229,22 @@ export const VILLES: Ville[] = [
     chantiers: [R(7, 874 / 1300, "Montluel : vitrage de porte vitrée de hall remplacé")],
   },
   {
+    slug: "saint-bonnet-de-mure",
+    nom: "Saint-Bonnet-de-Mure",
+    cp: "69720",
+    publie: true,
+    intro:
+      "J'interviens à Saint-Bonnet-de-Mure, à l'est de Lyon, notamment pour les syndics et les régies : portes d'entrée de résidence, vitrages de parties communes. Je me rends sur place, je prends les mesures et j'envoie un devis détaillé.",
+    voisines: ["Saint-Laurent-de-Mure", "Saint-Priest", "Genas", "Toussieu", "Saint-Pierre-de-Chandieu"],
+    chantiers: [
+      V(
+        "saint-bonnet-porte",
+        732 / 1300,
+        "Saint-Bonnet-de-Mure : double vitrage fissuré de la porte d'entrée d'une résidence (feuilleté 44.2 sur les deux faces), intervention en moins de 24 h pour le remplacer",
+      ),
+    ],
+  },
+  {
     slug: "saint-genis-les-ollieres",
     nom: "Saint-Genis-les-Ollières",
     cp: "69290",

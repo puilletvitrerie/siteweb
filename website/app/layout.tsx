@@ -69,7 +69,7 @@ const LOCAL_BUSINESS = {
   geo: { "@type": "GeoCoordinates", latitude: 45.7439321, longitude: 4.7706419 },
   areaServed: [
     "Lyon", "Villeurbanne", "Vaulx-en-Velin", "Bron", "Décines-Charpieu", "Meyzieu", "Rillieux-la-Pape", "Caluire-et-Cuire",
-    "Tassin-la-Demi-Lune", "Craponne", "Francheville", "Saint-Genis-les-Ollières", "Montluel", "Bourgoin-Jallieu",
+    "Tassin-la-Demi-Lune", "Craponne", "Francheville", "Saint-Genis-les-Ollières", "Montluel", "Bourgoin-Jallieu", "Saint-Bonnet-de-Mure",
   ].map((name) => ({ "@type": "City", name })),
   logo: "https://www.puilletvitrerie.fr/icon-192.png",
   image: "https://www.puilletvitrerie.fr/assets/camion-paysage.jpeg",
