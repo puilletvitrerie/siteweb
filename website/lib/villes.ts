@@ -449,10 +449,36 @@ export const VILLES: Ville[] = [
     slug: "saint-fons",
     nom: "Saint-Fons",
     cp: "69190",
-    publie: false, // masquée tant qu\'il n\'y a pas de chantier réel dans cette ville
+    publie: true,
     intro:
       "J'interviens à Saint-Fons pour remplacer les vitres cassées des particuliers, des commerces et des immeubles. Pour les portes d'entrée de résidence, je remets aux normes les anciens vitrages en passant au feuilleté 44.2, en conservant la menuiserie.",
     voisines: ["Vénissieux", "Pierre-Bénite", "Feyzin", "Lyon 7e", "Lyon 8e"],
+    chantiers: [
+      V(
+        "saint-fons-aerateur",
+        1100 / 1300,
+        "Saint-Fons : vitrage imprimé 200 fissuré dans un local poubelle, remplacé avec perçage du verre et pose d'un nouvel aérateur",
+      ),
+    ],
+    texte: [
+      {
+        h2: "Un vitrage imprimé avec aérateur, c'est quoi ?",
+        p: [
+          "Le verre imprimé 200 est un verre dont une face porte un relief fin et régulier. Il laisse passer la lumière mais brouille la vue : on ne voit pas à travers. C'est pour cela qu'on le trouve souvent dans les locaux poubelles, les caves, les salles de bain et les parties communes des immeubles.",
+          "Un local poubelle doit être aéré pour évacuer les odeurs et l'humidité. Quand la fenêtre ne s'ouvre pas, on perce le vitrage pour y poser un aérateur : une grille ronde qui laisse circuler l'air à travers la vitre.",
+        ],
+      },
+      {
+        h2: "Le chantier à Saint-Fons",
+        p: [
+          "Dans le local poubelle d'un immeuble de Saint-Fons, le vitrage imprimé 200 était fissuré depuis l'aérateur jusqu'au bas de la vitre. Je l'ai remplacé par un nouveau verre imprimé 200, percé pour recevoir un nouvel aérateur, sans changer la menuiserie.",
+        ],
+        liens: [
+          { href: "/vitrier-syndic-regie-lyon", label: "Vitrier pour les syndics et les régies" },
+          { href: "/realisations", label: "Toutes mes réalisations en images" },
+        ],
+      },
+    ],
   },
   {
     slug: "neuville-sur-saone",
