@@ -215,7 +215,7 @@ export const VILLES: Ville[] = [
       "J'interviens à Bron chez les particuliers et dans les résidences : vitres cassées, doubles vitrages, portes vitrées, mais aussi garde-corps vitrés de balcon. Le vitrage est remplacé sans changer la structure existante.",
     voisines: ["Lyon 8e", "Vénissieux", "Saint-Priest", "Chassieu", "Villeurbanne"],
     chantiers: [
-      V("bron-hall", 839 / 1300, "Bron : mise aux normes dans le hall d'une résidence, l'ancien simple vitrage de 4 mm remplacé par un vitrage feuilleté de sécurité"),
+      V("bron-hall", 839 / 1300, "Bron : remplacement d'un vitrage feuilleté dans le hall d'une copropriété"),
       R(1, 1100 / 852, "Bron : panneau en verre opale de garde-corps de balcon remplacé"),
     ],
   },
