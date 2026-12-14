@@ -312,10 +312,38 @@ export const VILLES: Ville[] = [
     slug: "ecully",
     nom: "Écully",
     cp: "69130",
-    publie: false, // masquée tant qu\'il n\'y a pas de chantier réel dans cette ville
+    publie: true,
     intro:
       "Écully est à quelques minutes de Francheville, où je suis installé, dans l'ouest lyonnais. J'y remplace les vitres cassées, les doubles vitrages embués et les vitrages de portes de résidence, sans changer la menuiserie. Mon camion transporte du verre en stock : un simple vitrage est recoupé et posé sur place, en moins de 2 heures en urgence.",
     voisines: ["Tassin-la-Demi-Lune", "Dardilly", "Champagne-au-Mont-d'Or", "Charbonnières-les-Bains", "Lyon 9e", "Lyon 5e"],
+    chantiers: [
+      V(
+        "ecully-stopsol",
+        741 / 1300,
+        "Écully : vitrage Stopsol extra-clair cassé lors d'un cambriolage, remplacé à l'identique sans changer la fenêtre en bois",
+      ),
+    ],
+    texte: [
+      {
+        h2: "C'est quoi un vitrage Stopsol ?",
+        p: [
+          "Le Stopsol est un verre réfléchissant : une fine couche à base d'oxydes métalliques est déposée sur l'une de ses faces au moment de sa fabrication. Cette couche fait partie du verre : elle ne se raye pas et ne se décolle pas comme un film collé sur une vitre.",
+          "Vu de l'extérieur en plein jour, il fait un effet miroir : on voit le reflet de la rue plutôt que l'intérieur de la pièce. Il limite aussi la chaleur du soleil et l'éblouissement. Le soir, quand la pièce est éclairée, l'effet s'inverse et on voit de nouveau à l'intérieur.",
+          "Ici, la couche est posée sur un verre extra-clair, c'est-à-dire un verre sans la légère teinte verte du verre ordinaire : la lumière qui entre dans la pièce reste naturelle et les couleurs ne sont pas modifiées.",
+        ],
+      },
+      {
+        h2: "Une vitre cassée lors d'un cambriolage",
+        p: [
+          "Lors d'un cambriolage à Écully, la vitre de cette fenêtre a été cassée et l'ouverture fermée provisoirement avec un panneau. J'ai remplacé le vitrage à l'identique, en Stopsol extra-clair, pour que la fenêtre retrouve exactement le même aspect qu'avant.",
+          "La fenêtre en bois n'a pas été changée : seul le vitrage a été remplacé.",
+        ],
+        liens: [
+          { href: "/vitrier-urgence-lyon", label: "Vitre cassée : dépannage en urgence" },
+          { href: "/realisations", label: "Toutes mes réalisations en images" },
+        ],
+      },
+    ],
   },
   {
     slug: "sainte-foy-les-lyon",
