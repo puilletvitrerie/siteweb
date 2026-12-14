@@ -71,6 +71,7 @@ export default function Footer() {
             {[
               { label: "Instagram", href: "https://www.instagram.com/puilletvitrerie" },
               { label: "TikTok", href: "https://www.tiktok.com/@puilletvitrerie" },
+              { label: "YouTube", href: "https://www.youtube.com/@puilletvitrerie" },
               { label: "LinkedIn", href: "https://www.linkedin.com/in/leopuilletvitrerie" },
               { label: "Facebook", href: "https://www.facebook.com/61584527427933" },
             ].map((s) => (
