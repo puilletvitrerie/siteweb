@@ -330,19 +330,21 @@ export const VILLES: Ville[] = [
     slug: "oullins",
     nom: "Oullins",
     cp: "69600",
-    publie: false, // masquée tant qu\'il n\'y a pas de chantier réel dans cette ville
+    publie: true,
     intro:
       "J'interviens à Oullins (aujourd'hui Oullins-Pierre-Bénite) pour les particuliers, les commerces du centre-ville et les copropriétés. Vitre cassée, double vitrage fissuré ou embué, vitrage de porte d'immeuble : je prends les mesures sur place et j'envoie un devis gratuit, dont le prix est le prix final.",
     voisines: ["Pierre-Bénite", "Sainte-Foy-lès-Lyon", "La Mulatière", "Saint-Genis-Laval", "Lyon 7e", "Francheville"],
+    chantiers: [V("oullins-porte-hall", 975 / 1300, "Oullins-Pierre-Bénite : vitrage cassé de la porte du hall d'un immeuble, remplacé par un verre feuilleté 44.2")],
   },
   {
     slug: "pierre-benite",
     nom: "Pierre-Bénite",
     cp: "69310",
-    publie: false, // masquée tant qu\'il n\'y a pas de chantier réel dans cette ville
+    publie: true,
     intro:
       "Au sud de Lyon, j'interviens à Pierre-Bénite (commune d'Oullins-Pierre-Bénite) pour remplacer les vitrages cassés des logements, des parties communes et des locaux professionnels. Pour les portes d'immeuble, je pose du verre feuilleté 44.2, conforme aux exigences de sécurité.",
     voisines: ["Oullins", "Saint-Fons", "Irigny", "Saint-Genis-Laval", "Lyon 7e"],
+    chantiers: [V("oullins-porte-hall", 975 / 1300, "Oullins-Pierre-Bénite : vitrage cassé de la porte du hall d'un immeuble, remplacé par un verre feuilleté 44.2")],
   },
   {
     slug: "irigny",
