@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
-import { villesVisibles, SHOW_DRAFTS_VILLES } from "@/lib/villes";
+import { notFound, permanentRedirect } from "next/navigation";
+import { VILLES, villesVisibles, SHOW_DRAFTS_VILLES } from "@/lib/villes";
 import BeforeAfterGallery from "@/components/BeforeAfterGallery";
 
 function getVille(slug: string) {
@@ -25,7 +25,11 @@ export async function generateMetadata({ params }: { params: Promise<{ ville: st
 const card: React.CSSProperties = { background: "#fff", border: "1px solid var(--color-line)", borderRadius: 18, padding: "20px 22px" };
 
 export default async function VillePage({ params }: { params: Promise<{ ville: string }> }) {
-  const v = getVille((await params).ville);
+  const slug = (await params).ville;
+  const v = getVille(slug);
+  // Ville masquée (pas encore de chantier réel) : on renvoie vers l'accueil plutôt qu'une page 404.
+  // Dès que la ville repasse en `publie: true`, la redirection disparaît toute seule.
+  if (!v && VILLES.some((x) => x.slug === slug)) permanentRedirect("/");
   if (!v) notFound();
   const autres = villesVisibles().filter((x) => x.slug !== v.slug);
 
