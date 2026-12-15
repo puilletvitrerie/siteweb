@@ -29,6 +29,7 @@ import p_vitre_cassee_copropriete from "@/content/blog/vitre-cassee-copropriete"
 import p_vitre_cassee_que_faire from "@/content/blog/vitre-cassee-que-faire";
 import p_vitre_cassee_vacances from "@/content/blog/vitre-cassee-vacances";
 import p_vitre_fissuree_changer from "@/content/blog/vitre-fissuree-changer";
+import p_vitrage_raye_que_faire from "@/content/blog/vitrage-raye-que-faire";
 import p_vitrier_miroitier_lyon from "@/content/blog/vitrier-miroitier-lyon";
 import p_vitrier_villeurbanne from "@/content/blog/vitrier-villeurbanne";
 import p_vitrine_magasin_cassee from "@/content/blog/vitrine-magasin-cassee";
@@ -55,6 +56,7 @@ export type Post = {
 };
 
 const POSTS: Post[] = [
+  p_vitrage_raye_que_faire,
   p_simple_vers_double_vitrage_ouvrant,
   p_bilan_annee_chantiers,
   p_bruit_de_la_rue_vitrage,
