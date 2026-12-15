@@ -27,6 +27,7 @@ Règles de rédaction :
 | 10 | 2026-12-08 | Chantier : remplacement d'un vitrage de 150 kg dans un hall d'immeuble | Brouillon prêt, à relire (ville : Rillieux-la-Pape, confirmée le 06/12) |
 | 10bis | 2026-12-16 | Vitrage rayé : peut-on enlever une rayure sur une vitre ? | Validé (en ligne le 16/12, sans photo) |
 | 11 | 2026-12-15 | Combien de temps pour remplacer un vitrage ? Les délais expliqués | Brouillon prêt, à relire |
+| 11bis | 2026-12-16 | Cambriolage pendant les fêtes : que faire si une vitre est cassée ? (chantier Écully) | Brouillon prêt, à relire |
 | 12 | 2026-12-22 | Vitrier miroitier à Lyon | Brouillon prêt, à relire |
 | 13 | 2026-12-29 | Verre armé : où on le trouve encore et par quoi le remplacer | Brouillon prêt, à relire |
 | 14 | 2027-01-05 | Porte vitrée d'immeuble vandalisée : les étapes de la remise en état | Brouillon prêt, à relire |

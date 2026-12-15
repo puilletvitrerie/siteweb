@@ -5,6 +5,7 @@
 // Pour préparer un article à l’avance : publie: false, puis passer à true après validation.
 // Un article validé à date future apparaît tout seul à sa date (pages revérifiées toutes les heures).
 
+import p_cambriolage_fetes_vitre_cassee from "@/content/blog/cambriolage-fetes-vitre-cassee";
 import p_bilan_annee_chantiers from "@/content/blog/bilan-annee-chantiers";
 import p_bruit_de_la_rue_vitrage from "@/content/blog/bruit-de-la-rue-vitrage";
 import p_buee_entre_les_vitres_double_vitrage from "@/content/blog/buee-entre-les-vitres-double-vitrage";
@@ -59,6 +60,7 @@ const POSTS: Post[] = [
   p_vitrage_raye_que_faire,
   p_simple_vers_double_vitrage_ouvrant,
   p_bilan_annee_chantiers,
+  p_cambriolage_fetes_vitre_cassee,
   p_bruit_de_la_rue_vitrage,
   p_buee_entre_les_vitres_double_vitrage,
   p_chantier_porte_bois_martele,
