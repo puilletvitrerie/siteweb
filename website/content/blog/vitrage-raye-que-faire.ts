@@ -63,10 +63,10 @@ const post: Post = {
       ]
     },
     {
-      "h2": "Demander un devis pour un vitrage rayé"
+      "h2": "La rayure ne part pas ? Je remplace votre vitrage"
     },
     {
-      "p": "Envoyez-moi une photo de la rayure et les dimensions de la vitre (largeur et hauteur visibles). Je vous dis tout de suite si un nettoyage peut suffire ou s'il faut remplacer. Le déplacement pour établir le devis est gratuit, et le devis est sans engagement. Appelez-moi au 06 50 44 06 73 ou envoyez votre demande depuis le site."
+      "p": "Faites d'abord le test de l'ongle et un bon nettoyage à l'eau savonneuse, comme expliqué plus haut. Si l'ongle accroche ou si la rayure est toujours là, il faut remplacer le vitrage, et je peux m'en occuper. Le déplacement pour établir le devis est gratuit, et le devis est sans engagement. Appelez-moi au 06 50 44 06 73 ou envoyez votre demande depuis le site."
     }
   ]
 };
