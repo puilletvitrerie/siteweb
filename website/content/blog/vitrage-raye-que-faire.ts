@@ -28,7 +28,7 @@ const post: Post = {
       "h2": "Le test de l'ongle"
     },
     {
-      "p": "Passez doucement l'ongle perpendiculairement à la rayure. S'il glisse sans accrocher, c'est souvent une simple trace en surface (calcaire, résidu, micro-rayure) qui peut partir avec un bon nettoyage. Si l'ongle accroche, la rayure est entrée dans le verre : on ne pourra pas la faire disparaître."
+      "p": "Passez doucement l'ongle perpendiculairement à la rayure. S'il glisse sans accrocher, c'est souvent une simple trace en surface (calcaire, résidu de colle, de peinture ou d'enduit) qui peut partir avec un bon nettoyage. Si l'ongle accroche, la rayure est entrée dans le verre : on ne pourra pas la faire disparaître."
     },
     {
       "h2": "Et les kits de polissage vendus sur internet ?"
