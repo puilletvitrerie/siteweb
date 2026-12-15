@@ -35,9 +35,12 @@ const post: Post = {
     },
     { h2: "Si une vitre a été cassée : dans quel ordre agir" },
     { p: "En quatre étapes, voici ce que je conseille." },
-    { h2: "1. Protégez-vous et ne touchez à rien" },
+    { h2: "1. Surtout, ne touchez pas au vitrage" },
     {
-      p: "Si vous pensez que quelqu'un est encore à l'intérieur, n'entrez pas et appelez le 17. Sinon, éloignez les enfants et les animaux des éclats, et évitez de ranger ou de nettoyer avant d'avoir pris des photos : elles vous serviront pour la plainte et pour l'assurance.",
+      p: "Si vous pensez que quelqu'un est encore à l'intérieur, n'entrez pas et appelez le 17.",
+    },
+    {
+      p: "Ensuite, ne touchez ni au vitrage cassé ni aux éclats. Souvent, la police ou la gendarmerie passe sur place pour relever des traces, notamment l'ADN. En touchant la vitre, vous risquez de vous blesser et d'effacer ces traces. Laissez tout en place, éloignez les enfants et les animaux, et attendez leur passage avant de ranger ou de nettoyer.",
     },
     { h2: "2. Prenez des photos" },
     {
@@ -49,7 +52,7 @@ const post: Post = {
     },
     { h2: "4. Faites sécuriser l'ouverture le jour même" },
     {
-      p: "Une fenêtre ouverte sur l'extérieur, c'est le froid, la pluie, et un logement qui n'est plus protégé. Je ferme l'ouverture le jour même avec une plaque OSB solidement fixée, 7j/7, y compris le week-end.",
+      p: "Une fenêtre ouverte sur l'extérieur, c'est le froid, la pluie, et un logement qui n'est plus protégé. Une fois la police ou la gendarmerie passée, je ferme l'ouverture le jour même avec une plaque OSB solidement fixée, 7j/7, y compris le week-end.",
     },
     { h2: "Remplacer le vitrage, sans changer la fenêtre" },
     {
@@ -61,7 +64,7 @@ const post: Post = {
     },
     { h2: "Un exemple réel à Écully" },
     {
-      p: "Lors d'un cambriolage à Écully, la vitre de cette fenêtre en bois a été cassée, puis l'ouverture fermée provisoirement avec un panneau (photo en haut de l'article). Le vitrage d'origine était un Stopsol extra clair, un verre réfléchissant qui fait un effet miroir en journée. Je l'ai remplacé à l'identique, sans toucher à la fenêtre, pour qu'elle retrouve exactement le même aspect qu'avant.",
+      p: "À Écully, le propriétaire de cette maison était parti au ski pendant les vacances. En son absence, des cambrioleurs ont cassé la vitre de cette fenêtre en bois et volé des affaires. Heureusement, il n'était pas chez lui, mais à son retour il a trouvé sa vitre cassée. L'ouverture avait été fermée provisoirement avec un panneau (photo en haut de l'article). Le vitrage d'origine était un Stopsol extra clair, un verre réfléchissant qui fait un effet miroir en journée. Je l'ai remplacé à l'identique, sans toucher à la fenêtre, pour qu'elle retrouve exactement le même aspect qu'avant.",
     },
     { h2: "Profiter du remplacement pour renforcer la vitre" },
     {
