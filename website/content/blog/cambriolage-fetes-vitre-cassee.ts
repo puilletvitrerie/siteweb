@@ -64,7 +64,7 @@ const post: Post = {
     },
     { h2: "Un exemple réel à Écully" },
     {
-      p: "À Écully, le propriétaire de cette maison était parti au ski pendant les vacances. En son absence, des cambrioleurs ont cassé la vitre de cette fenêtre en bois et volé des affaires. Heureusement, il n'était pas chez lui, mais à son retour il a trouvé sa vitre cassée. L'ouverture avait été fermée provisoirement avec un panneau (photo en haut de l'article). Le vitrage d'origine était un Stopsol extra clair, un verre réfléchissant qui fait un effet miroir en journée. Je l'ai remplacé à l'identique, sans toucher à la fenêtre, pour qu'elle retrouve exactement le même aspect qu'avant.",
+      p: "À Écully, le propriétaire était parti au ski pendant les vacances. En son absence, des cambrioleurs ont cassé la vitre de cette fenêtre en bois et volé des affaires. Heureusement, il n'était pas chez lui, mais à son retour il a trouvé sa vitre cassée. L'ouverture avait été fermée provisoirement avec un panneau (photo en haut de l'article). Le vitrage d'origine était un Stopsol extra clair, un verre réfléchissant qui fait un effet miroir en journée. Je l'ai remplacé à l'identique, sans toucher à la fenêtre, pour qu'elle retrouve exactement le même aspect qu'avant.",
     },
     { h2: "Profiter du remplacement pour renforcer la vitre" },
     {
