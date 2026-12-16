@@ -22,7 +22,7 @@ const post: Post = {
     { h2: "Avant de partir : les bons réflexes" },
     {
       ul: [
-        "Inscrivez votre logement à l'Opération Tranquillité Vacances. Le service est gratuit : la police ou la gendarmerie passe surveiller votre logement pendant votre absence. L'inscription se fait au commissariat, à la gendarmerie ou en ligne.",
+        "Inscrivez votre logement à l'Opération Tranquillité Vacances. Le service est gratuit : la police ou la gendarmerie passe surveiller votre logement pendant votre absence et vous prévient en cas de problème. L'inscription se fait en ligne, au commissariat ou à la gendarmerie, quelques jours avant de partir.",
         "Fermez tout, y compris les petites ouvertures qu'on oublie : fenêtre de salle de bain, fenêtre de toit, soupirail, porte de garage.",
         "Donnez l'impression que le logement est habité : un voisin qui relève le courrier et ouvre les volets, une lampe sur minuterie.",
         "Évitez d'annoncer vos dates de départ sur les réseaux sociaux.",
