@@ -6,7 +6,7 @@ const post: Post = {
   description:
     "Absences de fin d'année, nuits longues : comment protéger votre logement avant de partir, et que faire si une vitre est cassée lors d'un cambriolage à Lyon.",
   date: "2026-12-16",
-  publie: false,
+  publie: true,
   image: "/assets/villes/ecully-stopsol-avant.jpg",
   imageAlt: "Fenêtre en bois dont la vitre a été cassée lors d'un cambriolage, sécurisée provisoirement par un verre collé au silicone et un panneau en plastique scotché",
   avantApresEnHaut: {
