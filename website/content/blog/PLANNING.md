@@ -17,7 +17,7 @@ Règles de rédaction :
 | 1 | 2026-10-13 | Vitre cassée à Lyon : que faire en attendant le vitrier ? | Publié |
 | 2 | 2026-10-27 | Simple ou double vitrage : que choisir pour une fenêtre ancienne ? | Publié |
 | 3 | 2026-11-10 | Buée entre les vitres d'un double vitrage : pourquoi et que faire ? | Publié |
-| 4 | 2026-11-20 | Verre feuilleté 44.2 : pourquoi on l'utilise sur les portes d'immeuble | Publié |
+| 4 | 2026-11-20 | Verre feuilleté 44.2 : pourquoi on l’utilise sur les portes d’immeuble | Publié, réécrit le 16/12 en guide complet 33.2 / 44.2 / 55.2 (à relire) |
 | 5 | 2026-11-20 | Verre imprimé, martelé, dépoli : remplacer un vitrage à l'identique | Publié |
 | 6 | 2026-11-20 | Vitre cassée en copropriété : qui appelle le vitrier et comment ça se passe ? | Publié |
 | 7 | 2026-11-20 | Vitrine de magasin cassée : sécuriser et rouvrir rapidement | Publié |
