@@ -5,7 +5,7 @@ const post: Post = {
   "title": "Vitrage rayé : peut-on enlever une rayure sur une vitre ?",
   "description": "Vitre ou double vitrage rayé : pourquoi le polissage déçoit souvent, pourquoi l'assurance ne prend pas en charge et quand il faut remplacer le vitrage.",
   "date": "2026-12-16",
-  "publie": false,
+  "publie": true,
   "body": [
     {
       "p": "C'est une question qu'on me pose souvent au téléphone : « Mon vitrage est rayé, qu'est-ce que je peux faire ? » La réponse est rarement celle qu'on espère. Une vraie rayure dans le verre ne se répare pas proprement. Je vous explique pourquoi, ce que valent les solutions qu'on trouve sur internet, et comment se passe le remplacement."
