@@ -83,7 +83,7 @@ const post: Post = {
           avant: "/assets/villes/bron-hall-avant.jpg",
           apres: "/assets/villes/bron-hall-apres.jpg",
           ratio: 839 / 1300,
-          caption: "Bron : vitrage feuilleté du hall d'une copropriété remplacé.",
+          caption: "Bron : vitrage de 4 mm remis aux normes par un feuilleté.",
         },
         {
           avant: "/assets/services/feuillete-imprime-200-avant.jpg",
