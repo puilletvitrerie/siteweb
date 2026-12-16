@@ -335,7 +335,7 @@ export const VILLES: Ville[] = [
       {
         h2: "Une vitre cassée lors d'un cambriolage",
         p: [
-          "Lors d'un cambriolage à Écully, la vitre de cette fenêtre a été cassée. Pour combler le trou en attendant la fabrication du vitrage, j'ai découpé un verre de 4 mm et je l'ai collé au silicone. Le propriétaire a aussi scotché un panneau en plastique, le carré noir que l'on voit sur la photo. J'ai ensuite remplacé le vitrage à l'identique, en Stopsol extra-clair, pour que la fenêtre retrouve exactement le même aspect qu'avant.",
+          "Lors d'un cambriolage à Écully, la vitre de cette fenêtre a été cassée. J'ai effectué une mise en sécurité avec un vitrage de 4 mm, que j'ai collé au silicone afin de combler le trou et que le froid ne rentre pas en attendant la fabrication du vitrage. Le propriétaire a aussi scotché un panneau en plastique, le carré noir que l'on voit sur la photo. J'ai ensuite remplacé le vitrage à l'identique, en Stopsol extra-clair, pour que la fenêtre retrouve exactement le même aspect qu'avant.",
           "La fenêtre en bois n'a pas été changée : seul le vitrage a été remplacé.",
         ],
         liens: [

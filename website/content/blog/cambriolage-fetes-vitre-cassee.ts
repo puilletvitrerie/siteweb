@@ -64,7 +64,7 @@ const post: Post = {
     },
     { h2: "Un exemple réel à Écully" },
     {
-      p: "À Écully, le propriétaire était parti au ski pendant les vacances. En son absence, des cambrioleurs ont cassé la vitre de cette fenêtre en bois et volé des affaires. Heureusement, il n'était pas chez lui, mais à son retour il a trouvé sa vitre cassée. Pour combler le trou en attendant la fabrication du vitrage, j'ai découpé un verre de 4 mm et je l'ai collé au silicone. Le propriétaire a aussi scotché un panneau en plastique, le carré noir que l'on voit sur la photo en haut de l'article. Le vitrage d'origine était un Stopsol extra clair, un verre réfléchissant qui fait un effet miroir en journée. Je l'ai remplacé à l'identique, sans toucher à la fenêtre, pour qu'elle retrouve exactement le même aspect qu'avant.",
+      p: "À Écully, le propriétaire était parti au ski pendant les vacances. En son absence, des cambrioleurs ont cassé la vitre de cette fenêtre en bois et volé des affaires. Heureusement, il n'était pas chez lui, mais à son retour il a trouvé sa vitre cassée. J'ai effectué une mise en sécurité avec un vitrage de 4 mm, que j'ai collé au silicone afin de combler le trou et que le froid ne rentre pas en attendant la fabrication du vitrage. Le propriétaire a aussi scotché un panneau en plastique, le carré noir que l'on voit sur la photo en haut de l'article. Le vitrage d'origine était un Stopsol extra clair, un verre réfléchissant qui fait un effet miroir en journée. Je l'ai remplacé à l'identique, sans toucher à la fenêtre, pour qu'elle retrouve exactement le même aspect qu'avant.",
     },
     { h2: "Profiter du remplacement pour renforcer la vitre" },
     {
