@@ -8,7 +8,7 @@ const post: Post = {
   date: "2026-12-16",
   publie: false,
   image: "/assets/villes/ecully-stopsol-avant.jpg",
-  imageAlt: "Fenêtre en bois dont la vitre a été cassée lors d'un cambriolage, sécurisée provisoirement par un morceau de verre collé",
+  imageAlt: "Fenêtre en bois dont la vitre a été cassée lors d'un cambriolage, sécurisée provisoirement par un verre collé au silicone et un panneau en plastique scotché",
   avantApresEnHaut: {
     avant: "/assets/villes/ecully-stopsol-avant.jpg",
     apres: "/assets/villes/ecully-stopsol-apres.jpg",
@@ -64,7 +64,7 @@ const post: Post = {
     },
     { h2: "Un exemple réel à Écully" },
     {
-      p: "À Écully, le propriétaire était parti au ski pendant les vacances. En son absence, des cambrioleurs ont cassé la vitre de cette fenêtre en bois et volé des affaires. Heureusement, il n'était pas chez lui, mais à son retour il a trouvé sa vitre cassée. Pour sécuriser le trou en attendant la fabrication du vitrage, j'ai collé provisoirement un morceau de verre (photo en haut de l'article). Le vitrage d'origine était un Stopsol extra clair, un verre réfléchissant qui fait un effet miroir en journée. Je l'ai remplacé à l'identique, sans toucher à la fenêtre, pour qu'elle retrouve exactement le même aspect qu'avant.",
+      p: "À Écully, le propriétaire était parti au ski pendant les vacances. En son absence, des cambrioleurs ont cassé la vitre de cette fenêtre en bois et volé des affaires. Heureusement, il n'était pas chez lui, mais à son retour il a trouvé sa vitre cassée. Pour combler le trou en attendant la fabrication du vitrage, j'ai découpé un verre de 4 mm et je l'ai collé au silicone. Le propriétaire a aussi scotché un panneau en plastique, le carré noir que l'on voit sur la photo en haut de l'article. Le vitrage d'origine était un Stopsol extra clair, un verre réfléchissant qui fait un effet miroir en journée. Je l'ai remplacé à l'identique, sans toucher à la fenêtre, pour qu'elle retrouve exactement le même aspect qu'avant.",
     },
     { h2: "Profiter du remplacement pour renforcer la vitre" },
     {
