@@ -2,55 +2,84 @@ import type { Post } from "@/lib/blog";
 
 const post: Post = {
   slug: "simple-ou-double-vitrage-fenetre-ancienne",
-  title: "Simple ou double vitrage : que choisir pour une fenêtre ancienne ?",
+  title: "Double vitrage sur une fenêtre ancienne : est-ce possible ?",
   description:
-    "Fenêtre ancienne en bois à Lyon : faut-il remettre un simple vitrage ou passer au double vitrage ? Les critères pour bien choisir, expliqués par un artisan vitrier.",
-  date: "2026-10-27",
+    "Peut-on mettre un double vitrage sur une fenêtre ancienne en bois ? Pas dans l'ouvrant d'origine. Les deux vraies solutions, expliquées par un artisan vitrier à Lyon.",
+  date: "2026-12-16",
   publie: true,
   image: "/assets/services/mastic-apres.jpg",
-  imageAlt: "Fenêtre ancienne en bois avec vitrage neuf posé au mastic traditionnel",
+  imageAlt: "Fenêtre ancienne en bois avec un vitrage neuf posé au mastic traditionnel",
+  avantApresEnHaut: {
+    avant: "/assets/services/mastic-avant.jpg",
+    apres: "/assets/services/mastic-apres.jpg",
+    ratio: 1100 / 1183,
+    caption: "Francheville : vitre fendue d'une fenêtre ancienne, remplacée et posée au mastic traditionnel.",
+  },
   body: [
     {
-      p: "Quand une vitre casse sur une fenêtre ancienne, la question revient souvent : « Tant qu'à faire, on ne pourrait pas mettre du double vitrage ? » Parfois oui, parfois non. Tout dépend de la menuiserie. Voici comment je vous aide à décider.",
+      p: "Quand une vitre casse sur une fenêtre ancienne, la question revient presque à chaque fois : « Tant qu'à faire, on ne pourrait pas mettre du double vitrage ? » La réponse courte : pas dans l'ouvrant d'origine. Il reste deux vraies solutions, et je vous explique ici comment choisir.",
     },
-    { h2: "Ce qui compte d'abord : la feuillure" },
+    { h2: "Pourquoi un double vitrage ne rentre pas dans une fenêtre ancienne" },
     {
-      p: "La feuillure, c'est l'encoche du cadre dans laquelle repose le vitrage. Sur la plupart des fenêtres anciennes en bois, elle est étroite et prévue pour une seule épaisseur de verre. Un double vitrage est plus épais : il ne rentre pas toujours sans modifier la menuiserie, ce qui peut fragiliser le cadre ou dénaturer la fenêtre.",
+      p: "Le verre est posé dans la feuillure, l'encoche du cadre prévue pour le recevoir. Sur une fenêtre ancienne en bois, cette feuillure a été faite pour un simple vitrage, qui mesure en général 3 ou 4 mm d'épaisseur.",
     },
-    { h2: "Quand garder un simple vitrage" },
+    {
+      p: "Un double vitrage, c'est deux verres séparés par une lame d'air ou de gaz. Le plus courant, le 4/16/4, fait 24 mm d'épaisseur : six fois plus qu'un simple vitrage. Il ne rentre tout simplement pas dans la feuillure d'origine.",
+    },
+    {
+      p: "Il y a aussi le poids. Un verre de 4 mm pèse environ 10 kg au mètre carré, un double vitrage 4/16/4 environ 20 kg. Un ouvrant ancien n'est pas fait pour porter le double : même en creusant la feuillure, il finirait par s'affaisser et frotter.",
+    },
+    { h2: "Solution 1 : garder le simple vitrage, remplacé à l'identique" },
+    {
+      p: "C'est la solution que je fais le plus souvent sur les fenêtres anciennes. Je remplace le verre cassé par un verre de même épaisseur et je le pose au mastic traditionnel, comme à l'origine. La fenêtre garde son aspect et son cachet, sans travaux de menuiserie.",
+    },
+    {
+      p: "Comme je transporte du verre en stock dans mon camion, un simple vitrage est recoupé sur place et remplacé en moins de 2 heures en urgence.",
+    },
+    { p: "C'est le bon choix quand :" },
     {
       ul: [
-        "La fenêtre a du cachet (immeuble ancien, petits bois, verre imprimé d'origine) et vous voulez la conserver à l'identique.",
-        "La feuillure est trop fine pour accueillir un double vitrage.",
-        "Il s'agit d'une fenêtre de cage d'escalier, de cave ou d'un local non chauffé, où l'isolation compte peu.",
+        "La fenêtre a du cachet (immeuble ancien, petits bois, verre imprimé ou martelé d'origine) et vous voulez la conserver.",
+        "C'est une fenêtre de cage d'escalier, de cave ou d'un local non chauffé, où l'isolation compte peu.",
+        "Vous voulez simplement réparer une vitre cassée, vite, sans gros chantier.",
       ],
     },
     {
-      p: "Dans ces cas, je remplace le verre à l'identique et je le pose au mastic traditionnel, comme à l'origine. La fenêtre retrouve son aspect, sans travaux de menuiserie.",
-    },
-    { h2: "Une bonne feuillure ne suffit pas toujours" },
-    {
-      p: "Même quand la feuillure est assez grande, la menuiserie elle-même peut ne pas convenir. Avant de proposer un double vitrage sur une fenêtre ancienne, je vérifie :",
-    },
-    {
-      ul: [
-        "La largeur et la profondeur de la feuillure : il faut la place du vitrage, des cales et de la parclose.",
-        "La solidité de l'ouvrant et des paumelles : un double vitrage pèse environ deux fois plus lourd qu'un simple vitrage. Un ouvrant trop fin finit par s'affaisser et frotter.",
-        "L'état du bois : s'il est abîmé, fendu ou déformé, il ne tiendra pas le poids dans le temps.",
-        "La fixation : un double vitrage se pose avec une parclose, la fenêtre doit le permettre.",
-        "La fermeture : la fenêtre doit fermer sans forcer ni frotter.",
+      galerie: [
+        {
+          avant: "/assets/realisations/09-avant.jpg",
+          apres: "/assets/realisations/09-apres.jpg",
+          ratio: 1091 / 1300,
+          caption: "Lyon 2e : vitrage martelé d'une fenêtre de cage d'escalier remplacé à l'identique, posé au mastic traditionnel.",
+        },
       ],
     },
+    { h2: "Solution 2 : changer l'ouvrant pour passer au double vitrage" },
     {
-      p: "Si l'un de ces points ne va pas, je vous le dis franchement : mieux vaut garder un simple vitrage posé à l'identique que fragiliser votre fenêtre.",
+      p: "Si vous voulez vraiment du double vitrage, il faut un nouvel ouvrant, c'est-à-dire la partie de la fenêtre qui s'ouvre et qui porte le verre, avec une feuillure faite pour un double vitrage. Le dormant, la partie fixée au mur, peut souvent être conservé.",
     },
-    { h2: "Quand le double vitrage vaut le coup" },
     {
-      p: "Sur une menuiserie solide et adaptée, dans une pièce chauffée, le double vitrage limite les pertes de chaleur, la condensation et atténue les bruits extérieurs. C'est alors un vrai gain de confort.",
+      p: "Dans une pièce chauffée, c'est un vrai gain de confort : moins de pertes de chaleur, moins de condensation sur les vitres et moins de bruit de la rue. J'explique comment ça se passe étape par étape dans un article dédié.",
+    },
+    {
+      liens: [
+        { href: "/blog/simple-vers-double-vitrage-ouvrant", label: "Changer un simple vitrage en double vitrage" },
+      ],
+    },
+    { h2: "Et le survitrage ?" },
+    {
+      p: "Le survitrage consiste à ajouter un second verre devant la vitre existante. Je n'en pose pas : quand on me demande d'isoler une fenêtre à simple vitrage, je propose un vrai double vitrage, avec un nouvel ouvrant.",
     },
     { h2: "Comment je vous conseille" },
     {
-      p: "Je viens sur place, je mesure la feuillure et j'examine l'état du cadre. Je vous dis honnêtement ce qui est possible, sans vous pousser vers la solution la plus chère. Le déplacement pour établir le devis est gratuit, et le devis est sans engagement.",
+      p: "Je viens sur place, je regarde la fenêtre, son usage et l'état du bois, et je vous dis honnêtement ce qui est le plus adapté, sans vous pousser vers la solution la plus chère. Le déplacement pour établir le devis est gratuit, et le devis est sans engagement.",
+    },
+    {
+      liens: [
+        { href: "/survitrage-lyon", label: "Survitrage ou double vitrage à Lyon" },
+        { href: "/double-vitrage-lyon", label: "Remplacement de double vitrage" },
+        { href: "/blog/pose-au-mastic-traditionnel", label: "La pose au mastic traditionnel" },
+      ],
     },
   ],
 };

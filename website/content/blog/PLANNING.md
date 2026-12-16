@@ -15,14 +15,14 @@ Règles de rédaction :
 | # | Date | Sujet | État |
 |---|------|-------|------|
 | 1 | 2026-10-13 | Vitre cassée à Lyon : que faire en attendant le vitrier ? | Publié |
-| 2 | 2026-10-27 | Simple ou double vitrage : que choisir pour une fenêtre ancienne ? | Publié |
+| 2 | 2026-10-27 | Double vitrage sur une fenêtre ancienne : est-ce possible ? (ancien titre : Simple ou double vitrage…) | Publié, réécrit le 16/12 (aligné sur « il faut changer l'ouvrant ») à relire |
 | 3 | 2026-11-10 | Buée entre les vitres d'un double vitrage : pourquoi et que faire ? | Publié |
 | 4 | 2026-11-20 | Verre feuilleté 44.2 : pourquoi on l’utilise sur les portes d’immeuble | Publié, réécrit le 16/12 en guide complet 33.2 / 44.2 / 55.2 (à relire) |
 | 5 | 2026-11-20 | Verre imprimé, martelé, dépoli : remplacer un vitrage à l'identique | Publié |
 | 6 | 2026-11-20 | Vitre cassée en copropriété : qui appelle le vitrier et comment ça se passe ? | Publié |
 | 7 | 2026-11-20 | Vitrine de magasin cassée : sécuriser et rouvrir rapidement | Publié, réécrit le 16/12 (que faire, verre, Lyon 7e, liens) à relire |
 | 8 | 2026-11-24 | La pose au mastic traditionnel sur les fenêtres anciennes | Validé (en ligne le 24/11) |
-| 9bis | 2026-12-01 | Passer du simple au double vitrage : pourquoi il faut changer l'ouvrant | Validé (en ligne le 01/12) |
+| 9bis | 2026-12-01 | Changer un simple vitrage en double vitrage : comment ça se passe ? | Publié, réécrit le 16/12 (étapes, ce qui change, liens) à relire |
 | 9 | 2026-12-01 | Miroir sur mesure : salle de bain, dressing, hall d'immeuble | Brouillon prêt, à relire |
 | 10 | 2026-12-08 | Chantier : remplacement d'un vitrage de 150 kg dans un hall d'immeuble | Brouillon prêt, à relire (ville : Rillieux-la-Pape, confirmée le 06/12) |
 | 10bis | 2026-12-16 | Vitrage rayé : peut-on enlever une rayure sur une vitre ? | Validé (en ligne le 16/12, sans photo) |
