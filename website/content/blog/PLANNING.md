@@ -20,7 +20,7 @@ Règles de rédaction :
 | 4 | 2026-11-20 | Verre feuilleté 44.2 : pourquoi on l’utilise sur les portes d’immeuble | Publié, réécrit le 16/12 en guide complet 33.2 / 44.2 / 55.2 (à relire) |
 | 5 | 2026-11-20 | Verre imprimé, martelé, dépoli : remplacer un vitrage à l'identique | Publié |
 | 6 | 2026-11-20 | Vitre cassée en copropriété : qui appelle le vitrier et comment ça se passe ? | Publié |
-| 7 | 2026-11-20 | Vitrine de magasin cassée : sécuriser et rouvrir rapidement | Publié |
+| 7 | 2026-11-20 | Vitrine de magasin cassée : sécuriser et rouvrir rapidement | Publié, réécrit le 16/12 (que faire, verre, Lyon 7e, liens) à relire |
 | 8 | 2026-11-24 | La pose au mastic traditionnel sur les fenêtres anciennes | Validé (en ligne le 24/11) |
 | 9bis | 2026-12-01 | Passer du simple au double vitrage : pourquoi il faut changer l'ouvrant | Validé (en ligne le 01/12) |
 | 9 | 2026-12-01 | Miroir sur mesure : salle de bain, dressing, hall d'immeuble | Brouillon prêt, à relire |

@@ -41,7 +41,9 @@ export type Block =
   | { ul: string[] }
   | { img: string; alt: string; caption?: string }
   | { avant: string; apres: string; ratio: number; caption: string }
-  | { galerie: { avant: string; apres: string; ratio: number; caption: string }[] };
+  | { galerie: { avant: string; apres: string; ratio: number; caption: string }[] }
+  // Liens vers d'autres pages du site (services, articles), affichés en boutons.
+  | { liens: { href: string; label: string }[] };
 
 export type Post = {
   slug: string;

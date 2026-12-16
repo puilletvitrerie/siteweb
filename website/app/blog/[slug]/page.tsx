@@ -12,6 +12,7 @@ function texteDuBloc(b: Block): string {
   if ("p" in b) return b.p;
   if ("ul" in b) return b.ul.join(" ");
   if ("galerie" in b) return b.galerie.map((g) => g.caption).join(" ");
+  if ("liens" in b) return b.liens.map((l) => l.label).join(" ");
   if ("caption" in b) return b.caption ?? "";
   return "";
 }
@@ -72,6 +73,16 @@ function renderBlock(b: Block, i: number) {
     return (
       <div key={i} style={{ margin: "24px 0" }}>
         <BeforeAfterGallery size={85} maxWidth={640} items={[{ before: b.avant, after: b.apres, ratio: b.ratio, caption: b.caption }]} />
+      </div>
+    );
+  if ("liens" in b)
+    return (
+      <div key={i} className="flex flex-wrap gap-2" style={{ margin: "8px 0 24px" }}>
+        {b.liens.map((l) => (
+          <Link key={l.href} href={l.href} style={{ border: "1px solid var(--color-line)", background: "#fff", borderRadius: 999, padding: "8px 14px", fontSize: 15, fontWeight: 600, color: "var(--color-ink)" }}>
+            {l.label} →
+          </Link>
+        ))}
       </div>
     );
   if ("img" in b)
