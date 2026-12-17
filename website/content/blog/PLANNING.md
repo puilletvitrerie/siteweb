@@ -26,7 +26,7 @@ Règles de rédaction :
 | 9 | 2026-12-01 | Miroir sur mesure : salle de bain, dressing, hall d'immeuble | Brouillon prêt, à relire |
 | 10 | 2026-12-08 | Chantier : remplacement d'un vitrage de 150 kg dans un hall d'immeuble | Brouillon prêt, à relire (ville : Rillieux-la-Pape, confirmée le 06/12) |
 | 10bis | 2026-12-16 | Vitrage rayé : peut-on enlever une rayure sur une vitre ? | Validé (en ligne le 16/12, sans photo) |
-| 11 | 2026-12-15 | Combien de temps pour remplacer un vitrage ? Les délais expliqués | Brouillon prêt, à relire |
+| 11 | 2026-12-15 | Combien de temps pour remplacer un vitrage ? Les délais expliqués | Validé (en ligne le 17/12, allongé le 17/12) |
 | 11bis | 2026-12-16 | Cambriolage pendant les fêtes : que faire si une vitre est cassée ? (chantier Écully) | Validé (en ligne le 16/12) |
 | 12 | 2026-12-22 | Vitrier miroitier à Lyon | Brouillon prêt, à relire |
 | 13 | 2026-12-29 | Verre armé : où on le trouve encore et par quoi le remplacer | Brouillon prêt, à relire |
