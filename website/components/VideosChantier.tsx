@@ -1,5 +1,5 @@
 import VideoChantier from "@/components/VideoChantier";
-import { getVideos, type Video } from "@/lib/videos";
+import { getVideos, rang, type Video } from "@/lib/videos";
 
 // Bloc de vidéos de chantier à glisser dans une page (service, article, ville).
 // Défilement horizontal sur téléphone, grille sur ordinateur.
@@ -25,7 +25,8 @@ export function videoJsonLd(videos: Video[]) {
 }
 
 export default function VideosChantier({ ids, titre, etroit = false }: { ids: string[]; titre?: string; etroit?: boolean }) {
-  const videos = getVideos(ids);
+  // Ordre choisi dans la page, mais les vidéos lisibles sur place passent devant.
+  const videos = getVideos(ids).sort((a, b) => rang(a) - rang(b));
   if (videos.length === 0) return null;
   const jsonLd = videoJsonLd(videos);
   const seule = videos.length === 1;

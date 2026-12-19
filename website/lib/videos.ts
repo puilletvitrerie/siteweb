@@ -2,7 +2,10 @@
 // Deux sortes :
 // - `src` : vidéo hébergée sur le site. Uniquement la voix de Léo et le bruit du chantier,
 //   JAMAIS de musique du commerce (les musiques des reels n'ont de licence que sur Instagram).
-// - `instagram` : reel lu avec le lecteur officiel d'Instagram (la musique reste sous la licence d'Instagram).
+// - `instagram` : reel Instagram. La musique reste sous la licence d'Instagram.
+//   * `lisibleIci` : le lecteur officiel d'Instagram accepte de le lire sur le site (fenêtre par-dessus la page).
+//   * sinon (musique de la bibliothèque Instagram) : Instagram refuse de le lire ailleurs que chez lui,
+//     la carte ouvre donc directement le reel sur Instagram, dans un nouvel onglet.
 //   Rien n'est chargé chez Instagram avant le clic du visiteur.
 // Règle : une ville dans un titre seulement si elle est confirmée (voir photos-chantiers/villes.csv).
 
@@ -32,7 +35,12 @@ export type Video = {
   description?: string; // une phrase, pour Google (VideoObject)
   // Reel Instagram : code de l'adresse instagram.com/reel/CODE
   instagram?: string;
+  lisibleIci?: boolean;
 };
+
+// Reels que le lecteur d'Instagram accepte de lire sur un autre site (vérifié le 19/12/2026 :
+// audio d'origine ou musique autorisée). Les autres ont une musique de la bibliothèque Instagram.
+const LISIBLES_ICI = new Set(["DfxaK8woO5o", "DdjinFqKpuG", "DcbOYhoo9LT", "DcRFiu0Im4O", "DcJauccKllQ", "DbtQ7v-oGGN", "DbbbSo2IQ-7", "DbWNGekK1LB", "Da7wbV2Ioz9"]);
 
 const F = (id: string, o: Omit<Video, "id" | "poster" | "src" | "vtt">): Video => ({
   id,
@@ -44,6 +52,7 @@ const F = (id: string, o: Omit<Video, "id" | "poster" | "src" | "vtt">): Video =
 const I = (code: string, date: string, sujet: Sujet, titre: string): Video => ({
   id: code,
   instagram: code,
+  lisibleIci: LISIBLES_ICI.has(code),
   poster: `/videos/reels/${code}.jpg`,
   date,
   sujet,
@@ -163,3 +172,10 @@ export function getVideos(ids: string[]): Video[] {
 }
 
 export const dureeTexte = (s: number) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, "0")}`;
+
+// Ordre d'affichage : d'abord les vidéos lues sur le site (Léo explique), puis les reels lisibles ici,
+// puis ceux qui s'ouvrent sur Instagram.
+export function rang(v: Video): number {
+  if (v.src) return 0;
+  return v.lisibleIci ? 1 : 2;
+}

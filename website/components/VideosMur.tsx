@@ -1,9 +1,10 @@
 import VideoChantier from "@/components/VideoChantier";
 import { videoJsonLd } from "@/components/VideosChantier";
-import { SUJETS, VIDEOS } from "@/lib/videos";
+import { rang, SUJETS, VIDEOS } from "@/lib/videos";
 
 // Toutes les vidéos de chantier, rangées par sujet (page Réalisations).
-// Dans chaque sujet : d'abord les vidéos où Léo explique (hébergées sur le site), puis les plus récentes.
+// Dans chaque sujet : d'abord les vidéos où Léo explique (hébergées sur le site), puis les reels lisibles ici,
+// puis ceux qui s'ouvrent sur Instagram ; les plus récents d'abord.
 
 export default function VideosMur() {
   const jsonLd = videoJsonLd(VIDEOS);
@@ -11,7 +12,7 @@ export default function VideosMur() {
     <div>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {SUJETS.map((s) => {
-        const liste = VIDEOS.filter((v) => v.sujet === s.id).sort((a, b) => Number(Boolean(b.src)) - Number(Boolean(a.src)) || b.date.localeCompare(a.date));
+        const liste = VIDEOS.filter((v) => v.sujet === s.id).sort((a, b) => rang(a) - rang(b) || b.date.localeCompare(a.date));
         if (liste.length === 0) return null;
         return (
           <section key={s.id} style={{ marginBottom: 36 }}>

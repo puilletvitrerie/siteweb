@@ -32,7 +32,7 @@ export default function RealisationsPage() {
           <span style={{ fontFamily: F.serif, fontStyle: "italic", fontWeight: 400 }}>en vidéo</span>
         </h2>
         <p style={{ fontSize: 16, color: C.inkSoft, maxWidth: 680, lineHeight: 1.6, margin: "0 0 24px" }}>
-          Mes interventions filmées sur le chantier, rangées par type de travaux. Dans les vidéos « Je vous explique », je commente moi-même ce que je fais. Les autres sont mes reels Instagram, lus avec le lecteur d&apos;Instagram.
+          Mes interventions filmées sur le chantier, rangées par type de travaux. Dans les vidéos « Je vous explique », je commente moi-même ce que je fais. Les autres sont mes reels Instagram : ceux qui ont une musique s&apos;ouvrent directement sur Instagram.
         </p>
         <VideosMur />
 

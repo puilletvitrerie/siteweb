@@ -6,7 +6,8 @@ import { dureeTexte, type Video } from "@/lib/videos";
 
 // Une vidéo de chantier : miniature + bouton lecture. Rien n'est chargé avant le clic.
 // - vidéo hébergée sur le site : lecture dans la carte, avec les sous-titres ;
-// - reel Instagram : lecteur officiel d'Instagram dans une fenêtre par-dessus la page.
+// - reel Instagram lisible ici : lecteur officiel d'Instagram dans une fenêtre par-dessus la page ;
+// - reel avec une musique réservée à Instagram : la carte ouvre le reel sur Instagram (nouvel onglet).
 
 const BLUE = "#3B8FD4";
 
@@ -26,7 +27,40 @@ export default function VideoChantier({ v }: { v: Video }) {
     };
   }, [modal]);
 
+  // Reel dont la musique est réservée à Instagram : Instagram refuse de le lire ici, on l'ouvre chez lui.
+  const externe = !v.src && !!v.instagram && !v.lisibleIci;
   const play = () => (v.src ? setPlaying(true) : setModal(true));
+  const zone = { position: "absolute", inset: 0, padding: 0, border: "none", background: "transparent", cursor: "pointer", fontFamily: "inherit", display: "block" } as const;
+  const iconeInsta = <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /></svg>;
+
+  const vignette = (
+    <>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={v.poster} alt="" loading="lazy" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} />
+      <span aria-hidden style={{ position: "absolute", inset: 0, background: "linear-gradient(to bottom, rgba(0,0,0,0) 55%, rgba(0,0,0,.45))" }} />
+      <span aria-hidden style={{ position: "absolute", left: "50%", top: "50%", transform: "translate(-50%, -50%)", width: 64, height: 64, borderRadius: 999, background: BLUE, display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 10px 30px rgba(0,0,0,.35)" }}>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z" /></svg>
+      </span>
+      <span aria-hidden style={{ position: "absolute", left: 10, bottom: 10, display: "inline-flex", alignItems: "center", gap: 6, background: "rgba(15,15,15,.72)", color: "#fff", fontSize: 12, fontWeight: 700, padding: "4px 10px", borderRadius: 999 }}>
+        {v.src ? (
+          <>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z" /><path d="M19 11a7 7 0 0 1-14 0M12 18v3" /></svg>
+            Je vous explique{v.duree ? ` · ${dureeTexte(v.duree)}` : ""}
+          </>
+        ) : externe ? (
+          <>
+            {iconeInsta}
+            Voir sur Instagram ↗
+          </>
+        ) : (
+          <>
+            {iconeInsta}
+            Reel Instagram
+          </>
+        )}
+      </span>
+    </>
+  );
 
   return (
     <figure style={{ margin: 0, background: "#fff", border: "1px solid var(--color-line)", borderRadius: 16, overflow: "hidden" }}>
@@ -36,32 +70,13 @@ export default function VideoChantier({ v }: { v: Video }) {
             <source src={v.src} type="video/mp4" />
             {v.vtt && <track kind="subtitles" src={v.vtt} srcLang="fr" label="Français" default />}
           </video>
+        ) : externe ? (
+          <a href={`https://www.instagram.com/reel/${v.instagram}/`} target="_blank" rel="noopener noreferrer" aria-label={`Voir la vidéo sur Instagram (nouvel onglet) : ${v.titre}`} style={zone}>
+            {vignette}
+          </a>
         ) : (
-          <button
-            type="button"
-            onClick={play}
-            aria-label={`Lire la vidéo : ${v.titre}`}
-            style={{ position: "absolute", inset: 0, padding: 0, border: "none", background: "transparent", cursor: "pointer", fontFamily: "inherit" }}
-          >
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={v.poster} alt="" loading="lazy" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} />
-            <span aria-hidden style={{ position: "absolute", inset: 0, background: "linear-gradient(to bottom, rgba(0,0,0,0) 55%, rgba(0,0,0,.45))" }} />
-            <span aria-hidden style={{ position: "absolute", left: "50%", top: "50%", transform: "translate(-50%, -50%)", width: 64, height: 64, borderRadius: 999, background: BLUE, display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 10px 30px rgba(0,0,0,.35)" }}>
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z" /></svg>
-            </span>
-            <span aria-hidden style={{ position: "absolute", left: 10, bottom: 10, display: "inline-flex", alignItems: "center", gap: 6, background: "rgba(15,15,15,.72)", color: "#fff", fontSize: 12, fontWeight: 700, padding: "4px 10px", borderRadius: 999 }}>
-              {v.src ? (
-                <>
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z" /><path d="M19 11a7 7 0 0 1-14 0M12 18v3" /></svg>
-                  Je vous explique{v.duree ? ` · ${dureeTexte(v.duree)}` : ""}
-                </>
-              ) : (
-                <>
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /></svg>
-                  Reel Instagram
-                </>
-              )}
-            </span>
+          <button type="button" onClick={play} aria-label={`Lire la vidéo : ${v.titre}`} style={zone}>
+            {vignette}
           </button>
         )}
       </div>
