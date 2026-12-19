@@ -35,6 +35,12 @@ const post: Post = {
       "p": "Un miroir de hall cassé ou abîmé ? Je le remplace à l'identique pour retrouver l'harmonie de l'entrée, comme récemment dans un hall de copropriété entre deux poteaux en bois."
     },
     {
+      "instagram": "Dd4CGY7h-Es"
+    },
+    {
+      "p": "Autre chantier, dans un ascenseur : le miroir avait été cassé pendant un déménagement. Je l'ai remplacé par un miroir de 4 mm aux bords polis, avec un film de sécurité au dos."
+    },
+    {
       "instagram": "DWjsAuKCEiy"
     },
     {

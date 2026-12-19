@@ -23,7 +23,7 @@ const post: Post = {
     {
       p: "C'est un vitrage fait de deux feuilles de verre collées entre elles par un film plastique transparent très résistant. Quand il casse, il se fissure en toile d'araignée, mais les morceaux restent collés au film : pas d'éclats qui tombent sur les passants, et l'ouverture reste fermée jusqu'au remplacement. Un verre ordinaire, lui, se brise en morceaux tranchants qui tombent.",
     },
-    { instagram: "DhDnI4-BhcB" },
+    { instagram: "DgfmQLuBxl-" },
     { h2: "Comment lire 33.2, 44.2 ou 55.2" },
     {
       p: "Les deux premiers chiffres donnent l'épaisseur de chacune des deux feuilles de verre, en millimètres. Le chiffre après le point donne le nombre de films collés entre les deux verres. Chaque film fait 0,38 mm : le « .2 » veut donc dire deux films, soit 0,76 mm de film en tout.",

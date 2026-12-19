@@ -22,7 +22,7 @@ const post: Post = {
       "p": "C'est le cas le plus fréquent sur les fenêtres anciennes de cage d'escalier, les impostes ou les petits carreaux. Sur une menuiserie ancienne, je pose le verre au mastic traditionnel, comme à l'origine."
     },
     {
-      "instagram": "DcbOYhoo9LT"
+      "instagram": "Dd9MfG_oqD0"
     },
     {
       "h2": "Feuilleté, double vitrage, miroirs : 24 à 72 heures"
@@ -32,6 +32,9 @@ const post: Post = {
     },
     {
       "p": "Bonne nouvelle : un verre feuilleté cassé reste en place. Le film plastique entre les deux verres retient les morceaux, donc la porte ou la fenêtre reste fermée en attendant le nouveau vitrage."
+    },
+    {
+      "instagram": "DcbOYhoo9LT"
     },
     {
       "liens": [

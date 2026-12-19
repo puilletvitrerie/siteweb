@@ -42,13 +42,16 @@ const post: Post = {
       ]
     },
     {
-      "instagram": "DdjinFqKpuG"
+      "instagram": "Db_Y9uvsi-a"
     },
     {
       "h2": "Et si la porte du hall ne ferme plus ?"
     },
     {
       "p": "Une porte d'immeuble ouverte, c'est un problème de sécurité pour tous les résidents. S'il n'y a plus de vitrage, je peux sécuriser l'ouverture le jour même avec une plaque OSB, en attendant la fabrication du vitrage."
+    },
+    {
+      "instagram": "DdjinFqKpuG"
     },
     {
       "p": "Le déplacement pour établir le devis est gratuit, et le devis est sans engagement. Appelez-moi au 06 50 44 06 73 ou envoyez votre demande depuis le site, avec une photo si possible."

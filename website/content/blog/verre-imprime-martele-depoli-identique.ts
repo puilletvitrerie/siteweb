@@ -36,11 +36,12 @@ const post: Post = {
     {
       p: "Sur les très vieux vitrages, le motif exact n'est parfois plus fabriqué. Dans ce cas, je vous montre le modèle le plus proche avant de commander, pour que vous sachiez à quoi vous attendre.",
     },
-    { instagram: "Dg43G8noIdw" },
+    { instagram: "DXof_zLCBg9" },
     { h2: "Remplacé sur mesure, souvent dans la journée" },
     {
       p: "Chaque vitrage est coupé aux dimensions exactes de votre menuiserie. Quand j'ai le verre en stock dans mon camion, comme pour les chantiers de Lyon 6e et Lyon 2e plus bas, je le recoupe sur place et le remplacement est fait en moins de 2 heures. Pour un verre à commander, comptez 24 à 72 heures.",
     },
+    { instagram: "Dg43G8noIdw" },
     { h2: "Le respect de la menuiserie" },
     {
       p: "Sur une porte ou une fenêtre en bois, je retire et je repose les parcloses avec soin, ou je refais le mastic à l'ancienne quand le verre était posé au mastic. Le nouveau vitrage s'intègre aux autres carreaux, sans changer la menuiserie.",
