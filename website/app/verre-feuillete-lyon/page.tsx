@@ -31,6 +31,7 @@ export default function Page() {
       sections={[
         {
           h2: "Que signifie 44.2 ?",
+          videos: ["oullins-bas-porte-allee", "DYPpwezoNDU"],
           p: [
             "Un verre feuilleté est fait de deux feuilles de verre collées entre elles par un film plastique très résistant. Dans « 44.2 », les deux premiers chiffres indiquent deux feuilles de 4 mm, et le « .2 » indique deux films intercalaires. On obtient un vitrage d'environ 9 mm d'épaisseur.",
             "Un vitrage ordinaire se brise en morceaux tranchants qui tombent. Le feuilleté, lui, se fissure, mais les éclats restent collés au film : la vitre reste en place, personne ne se blesse et l'ouverture reste fermée jusqu'au remplacement.",
@@ -38,6 +39,7 @@ export default function Page() {
         },
         {
           h2: "Où poser du verre feuilleté ?",
+          videos: ["DcMDIG1oYLW", "DehXr88oqIK"],
           ul: [
             "Portes d'immeuble : souvent poussées, claquées ou heurtées, dans un lieu de passage avec des enfants et des personnes âgées.",
             "Vitrines de commerce : le vitrage reste en place et limite l'intrusion en attendant la réparation.",
@@ -46,6 +48,7 @@ export default function Page() {
         },
         {
           h2: "Remise aux normes des portes d'immeuble",
+          videos: ["porte-immeuble-8-mm-feuillete-44-2"],
           p: [
             "Sur certaines portes anciennes, on trouve encore du verre simple de 6 ou 8 mm. Lors d'un remplacement, je propose de passer au feuilleté 44.2, plus sûr pour les occupants, en conservant la menuiserie.",
             "À Vaulx-en-Velin, une porte de hall équipée d'un verre simple de 8 mm a été brisée : je l'ai remplacée aux normes par un feuilleté 44.2.",

@@ -17,10 +17,18 @@ const post: Post = {
       "p": "Le treillis métallique maintient les morceaux en place quand le verre casse. On le trouve en petites ou grosses mailles."
     },
     {
+      "videos": ["vitrages-armes-menuiserie-fer"],
+      "titre": "En vidéo"
+    },
+    {
       "h2": "Remplacer à l'identique"
     },
     {
       "p": "Quand un verre armé casse, on peut le remplacer par un verre armé du même type pour garder l'aspect d'origine, par exemple sur une verrière ou une porte ancienne."
+    },
+    {
+      "videos": ["DgIY1TLBOAk"],
+      "titre": "En vidéo"
     },
     {
       "h2": "Ou passer au feuilleté"

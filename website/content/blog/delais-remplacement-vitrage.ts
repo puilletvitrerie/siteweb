@@ -22,6 +22,10 @@ const post: Post = {
       "p": "C'est le cas le plus fréquent sur les fenêtres anciennes de cage d'escalier, les impostes ou les petits carreaux. Sur une menuiserie ancienne, je pose le verre au mastic traditionnel, comme à l'origine."
     },
     {
+      "videos": ["urgence-vitre-cassee-pompiers", "DgnqesVBQ_4"],
+      "titre": "En vidéo"
+    },
+    {
       "h2": "Feuilleté, double vitrage, miroirs : 24 à 72 heures"
     },
     {
@@ -62,6 +66,10 @@ const post: Post = {
         { "href": "/vitrier-syndic-regie-lyon", "label": "Vitrier pour syndics et régies à Lyon" },
         { "href": "/blog/vitre-cassee-copropriete", "label": "Vitre cassée en copropriété : comment ça se passe" }
       ]
+    },
+    {
+      "videos": ["porte-immeuble-8-mm-feuillete-44-2"],
+      "titre": "En vidéo"
     },
     {
       "h2": "Les grands vitrages"

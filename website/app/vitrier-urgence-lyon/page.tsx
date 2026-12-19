@@ -27,6 +27,7 @@ export default function Page() {
       sections={[
         {
           h2: "Comment se passe une intervention en urgence",
+          videos: ["urgence-vitre-cassee-pompiers", "DfxaK8woO5o", "DgnqesVBQ_4"],
           ul: [
             "Vous appelez le 06 50 44 06 73, ou vous envoyez une photo de la vitre sur WhatsApp.",
             "Je vous dis tout de suite si le vitrage peut être remplacé dans la journée ou s'il doit être fabriqué sur mesure.",

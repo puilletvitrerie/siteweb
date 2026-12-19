@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { VILLES, villesVisibles, SHOW_DRAFTS_VILLES } from "@/lib/villes";
 import BeforeAfterGallery from "@/components/BeforeAfterGallery";
+import VideosChantier from "@/components/VideosChantier";
 
 function getVille(slug: string) {
   return villesVisibles().find((v) => v.slug === slug);
@@ -95,6 +96,7 @@ export default async function VillePage({ params }: { params: Promise<{ ville: s
                 <BeforeAfterGallery items={v.chantiers.map((c) => ({ before: c.avant, after: c.apres, ratio: c.ratio, caption: c.caption }))} />
               </div>
             )}
+            {v.videos && v.videos.length > 0 && <VideosChantier ids={v.videos} titre={`En vidéo à ${v.nom}`} etroit />}
             {v.photo && (
               // eslint-disable-next-line @next/next/no-img-element
               <img src={v.photo.src} alt={v.photo.alt} className="w-full rounded-2xl" style={{ maxHeight: 460, objectFit: "cover" }} />
@@ -141,6 +143,7 @@ export default async function VillePage({ params }: { params: Promise<{ ville: s
                 {bloc.p.map((para, i) => (
                   <p key={i} style={{ margin: "0 0 14px" }}>{para}</p>
                 ))}
+                {bloc.videos && bloc.videos.length > 0 && <VideosChantier ids={bloc.videos} />}
                 {bloc.liens && bloc.liens.length > 0 && (
                   <div style={{ margin: "4px 0 24px" }}>
                     <div style={{ fontWeight: 700, fontSize: 15, marginBottom: 8 }}>Voir en photos :</div>

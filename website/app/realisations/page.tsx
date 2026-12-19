@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import RealisationsSlider from "@/components/RealisationsSlider";
-import InstagramVideos from "@/components/InstagramVideos";
+import VideosMur from "@/components/VideosMur";
 
 export const metadata: Metadata = {
   title: "Réalisations de vitrier à Lyon, avant / après",
@@ -31,7 +31,10 @@ export default function RealisationsPage() {
           Mes chantiers{" "}
           <span style={{ fontFamily: F.serif, fontStyle: "italic", fontWeight: 400 }}>en vidéo</span>
         </h2>
-        <InstagramVideos />
+        <p style={{ fontSize: 16, color: C.inkSoft, maxWidth: 680, lineHeight: 1.6, margin: "0 0 24px" }}>
+          Mes interventions filmées sur le chantier, rangées par type de travaux. Dans les vidéos « Je vous explique », je commente moi-même ce que je fais. Les autres sont mes reels Instagram, lus avec le lecteur d&apos;Instagram.
+        </p>
+        <VideosMur />
 
         <div style={{ marginTop: 24, padding: "22px 22px", borderRadius: 18, background: "#fff", border: `1px solid ${C.line}` }} className="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div>

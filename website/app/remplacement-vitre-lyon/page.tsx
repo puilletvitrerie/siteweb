@@ -37,6 +37,7 @@ export default function Page() {
         },
         {
           h2: "Comment ça se passe",
+          videos: ["Dd9MfG_oqD0", "DcbOYhoo9LT", "DX1jgblI3Z1"],
           ul: [
             "Vous m'envoyez une photo et les dimensions, ou je me déplace gratuitement pour prendre les mesures.",
             "Je vous envoie un devis clair et détaillé : le prix du devis est le prix final.",
@@ -46,6 +47,7 @@ export default function Page() {
         },
         {
           h2: "Remise aux normes des portes d'immeuble",
+          videos: ["porte-immeuble-8-mm-feuillete-44-2"],
           p: [
             "Sur les portes d'immeuble, je peux remplacer un ancien vitrage simple par un verre feuilleté 44.2 : en cas de choc, il se fissure mais reste en place, ce qui limite les risques de blessure et d'intrusion.",
           ],

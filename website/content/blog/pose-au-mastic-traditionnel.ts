@@ -24,6 +24,10 @@ const post: Post = {
       ]
     },
     {
+      "videos": ["urgence-vitre-cassee-pompiers", "DX1jgblI3Z1"],
+      "titre": "En vidéo"
+    },
+    {
       "h2": "Pourquoi garder cette technique"
     },
     {

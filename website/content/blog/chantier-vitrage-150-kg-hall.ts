@@ -31,7 +31,11 @@ const post: Post = {
       "p": "Le nouveau vitrage a été mis en place, calé et fixé dans la menuiserie existante. Le hall a retrouvé sa transparence et sa sécurité."
     },
     {
-      "p": "Retrouvez aussi la vidéo de ce chantier sur mon compte Instagram @puilletvitrerie."
+      "p": "La vidéo de ce chantier est juste en dessous, et vous en trouverez d'autres sur mon compte Instagram @puilletvitrerie."
+    },
+    {
+      "videos": ["DcMDIG1oYLW"],
+      "titre": "En vidéo"
     },
     {
       "h2": "Avant / après en image"

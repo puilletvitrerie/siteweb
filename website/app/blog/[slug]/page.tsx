@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import BeforeAfterGallery from "@/components/BeforeAfterGallery";
+import VideosChantier from "@/components/VideosChantier";
 import { getPost, getPublishedPosts, formatDate, SHOW_DRAFTS, type Block, type Post } from "@/lib/blog";
 import { villesVisibles, type Ville } from "@/lib/villes";
 
@@ -14,6 +15,7 @@ function texteDuBloc(b: Block): string {
   if ("galerie" in b) return b.galerie.map((g) => g.caption).join(" ");
   if ("liens" in b) return b.liens.map((l) => l.label).join(" ");
   if ("caption" in b) return b.caption ?? "";
+  if ("videos" in b) return b.titre ?? "";
   return "";
 }
 
@@ -85,6 +87,7 @@ function renderBlock(b: Block, i: number) {
         ))}
       </div>
     );
+  if ("videos" in b) return <VideosChantier key={i} ids={b.videos} titre={b.titre} etroit />;
   if ("img" in b)
     return (
       <figure key={i} style={{ margin: "24px 0" }}>

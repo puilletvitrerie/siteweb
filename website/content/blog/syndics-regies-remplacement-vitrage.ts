@@ -25,6 +25,10 @@ const post: Post = {
       "p": "Je me rends sur place en toute autonomie : si personne n'est disponible pour m'accueillir, je sonne chez un copropriétaire pour me faire ouvrir. Je relève ensuite les dimensions et le type de vitrage."
     },
     {
+      "videos": ["DdjinFqKpuG"],
+      "titre": "En vidéo"
+    },
+    {
       "h2": "Un devis clair, puis une intervention rapide"
     },
     {
