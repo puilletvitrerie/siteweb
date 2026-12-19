@@ -41,7 +41,7 @@ export default function VideosChantier({ ids, titre, etroit = false }: { ids: st
           <VideoChantier v={videos[0]} />
         </div>
       ) : (
-        <div className={`flex md:grid ${cols} gap-4 overflow-x-auto md:overflow-visible snap-x snap-mandatory pb-2 -mx-5 px-5 md:mx-0 md:px-0`} style={etroit ? undefined : { maxWidth: videos.length === 2 ? 680 : undefined }}>
+        <div className={`flex md:grid ${cols} gap-4 overflow-x-auto md:overflow-visible snap-x snap-mandatory scroll-px-5 md:scroll-px-0 pb-2 -mx-5 px-5 md:mx-0 md:px-0`} style={etroit ? undefined : { maxWidth: videos.length === 2 ? 680 : undefined }}>
           {videos.map((v) => (
             <div key={v.id} className="snap-start shrink-0 w-[72%] sm:w-[45%] md:w-auto">
               <VideoChantier v={v} />
