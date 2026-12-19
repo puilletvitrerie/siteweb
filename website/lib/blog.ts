@@ -43,7 +43,9 @@ export type Block =
   | { avant: string; apres: string; ratio: number; caption: string }
   | { galerie: { avant: string; apres: string; ratio: number; caption: string }[] }
   // Liens vers d'autres pages du site (services, articles), affichés en boutons.
-  | { liens: { href: string; label: string }[] };
+  | { liens: { href: string; label: string }[] }
+  // Une vidéo Instagram (code de l'adresse instagram.com/reel/CODE), une seule par article.
+  | { instagram: string };
 
 export type Post = {
   slug: string;

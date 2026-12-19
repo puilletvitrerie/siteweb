@@ -24,6 +24,9 @@ const post: Post = {
       ]
     },
     {
+      "instagram": "DX1jgblI3Z1"
+    },
+    {
       "h2": "Pourquoi garder cette technique"
     },
     {

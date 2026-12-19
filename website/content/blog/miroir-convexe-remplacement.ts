@@ -32,6 +32,9 @@ const post: Post = {
       "p": "C'est une intervention rapide, qui redonne de la sécurité à tout l'immeuble."
     },
     {
+      "instagram": "DWg5JDaK7id"
+    },
+    {
       "h2": "Avant / après en image"
     },
     {

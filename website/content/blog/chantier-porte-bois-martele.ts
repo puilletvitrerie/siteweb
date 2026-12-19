@@ -19,6 +19,9 @@ const post: Post = {
       "p": "Le défi était de trouver un verre martelé dont le motif se fonde avec les carreaux voisins. J'ai comparé les références pour choisir le plus proche."
     },
     {
+      "instagram": "DXof_zLCBg9"
+    },
+    {
       "h2": "Respecter la menuiserie"
     },
     {

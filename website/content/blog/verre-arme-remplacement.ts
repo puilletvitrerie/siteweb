@@ -17,6 +17,9 @@ const post: Post = {
       "p": "Le treillis métallique maintient les morceaux en place quand le verre casse. On le trouve en petites ou grosses mailles."
     },
     {
+      "instagram": "DhBCTDUhmH6"
+    },
+    {
       "h2": "Remplacer à l'identique"
     },
     {

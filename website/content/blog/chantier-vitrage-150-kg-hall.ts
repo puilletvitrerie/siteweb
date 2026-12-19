@@ -34,6 +34,9 @@ const post: Post = {
       "p": "Retrouvez aussi la vidéo de ce chantier sur mon compte Instagram @puilletvitrerie."
     },
     {
+      "instagram": "DcMDIG1oYLW"
+    },
+    {
       "h2": "Avant / après en image"
     },
     {

@@ -22,6 +22,9 @@ const post: Post = {
       "p": "C'est le cas le plus fréquent sur les fenêtres anciennes de cage d'escalier, les impostes ou les petits carreaux. Sur une menuiserie ancienne, je pose le verre au mastic traditionnel, comme à l'origine."
     },
     {
+      "instagram": "DcbOYhoo9LT"
+    },
+    {
       "h2": "Feuilleté, double vitrage, miroirs : 24 à 72 heures"
     },
     {

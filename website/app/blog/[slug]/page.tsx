@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import BeforeAfterGallery from "@/components/BeforeAfterGallery";
+import VideoInstagram from "@/components/VideoInstagram";
 import { getPost, getPublishedPosts, formatDate, SHOW_DRAFTS, type Block, type Post } from "@/lib/blog";
 import { villesVisibles, type Ville } from "@/lib/villes";
 
@@ -85,6 +86,7 @@ function renderBlock(b: Block, i: number) {
         ))}
       </div>
     );
+  if ("instagram" in b) return <VideoInstagram key={i} code={b.instagram} />;
   if ("img" in b)
     return (
       <figure key={i} style={{ margin: "24px 0" }}>
