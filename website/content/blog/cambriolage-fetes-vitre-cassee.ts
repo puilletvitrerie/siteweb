@@ -66,7 +66,6 @@ const post: Post = {
     {
       p: "À Écully, le propriétaire était parti au ski pendant les vacances. En son absence, des cambrioleurs ont cassé la vitre de cette fenêtre en bois et volé des affaires. Heureusement, il n'était pas chez lui, mais à son retour il a trouvé sa vitre cassée. J'ai effectué une mise en sécurité avec un vitrage de 4 mm, que j'ai collé au silicone afin de combler le trou et que le froid ne rentre pas en attendant la fabrication du vitrage. Le propriétaire a aussi scotché un panneau en plastique, le carré noir que l'on voit sur la photo en haut de l'article. Le vitrage d'origine était un Stopsol extra clair, un verre réfléchissant qui fait un effet miroir en journée. Je l'ai remplacé à l'identique, sans toucher à la fenêtre, pour qu'elle retrouve exactement le même aspect qu'avant.",
     },
-    { videos: ["stopsol-ecully"], titre: "En vidéo" },
     { h2: "Profiter du remplacement pour renforcer la vitre" },
     {
       p: "Si la vitre doit de toute façon être changée, c'est le bon moment pour choisir un verre feuilleté. Il est composé de deux verres collés par un film plastique : même cassé, il reste en place et n'ouvre pas immédiatement un passage. Il ne rend pas une fenêtre inviolable, mais il retarde l'effraction. C'est le verre utilisé sur les portes d'immeuble, et il existe aussi en double vitrage.",

@@ -34,10 +34,6 @@ const post: Post = {
       "p": "Une fois le devis accepté, le vitrage est fabriqué sur mesure puis posé, en général sous 24 à 72 heures. Je retire la protection, je pose le verre et je laisse les lieux propres."
     },
     {
-      "videos": ["DaZ5B1fKJD-", "Da-QgZFIO2A"],
-      "titre": "En vidéo"
-    },
-    {
       "h2": "Avant / après"
     },
     {

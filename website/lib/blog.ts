@@ -43,9 +43,7 @@ export type Block =
   | { avant: string; apres: string; ratio: number; caption: string }
   | { galerie: { avant: string; apres: string; ratio: number; caption: string }[] }
   // Liens vers d'autres pages du site (services, articles), affichés en boutons.
-  | { liens: { href: string; label: string }[] }
-  // Vidéos de chantier (identifiants de lib/videos.ts), affichées avec un titre facultatif.
-  | { videos: string[]; titre?: string };
+  | { liens: { href: string; label: string }[] };
 
 export type Post = {
   slug: string;

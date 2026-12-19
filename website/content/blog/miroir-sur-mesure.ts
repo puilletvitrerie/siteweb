@@ -35,10 +35,6 @@ const post: Post = {
       "p": "Un miroir de hall cassé ou abîmé ? Je le remplace à l'identique pour retrouver l'harmonie de l'entrée, comme récemment dans un hall de copropriété entre deux poteaux en bois."
     },
     {
-      "videos": ["DWjsAuKCEiy"],
-      "titre": "En vidéo"
-    },
-    {
       "h2": "Avant / après"
     },
     {

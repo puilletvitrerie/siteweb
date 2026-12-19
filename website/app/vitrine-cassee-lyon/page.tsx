@@ -48,7 +48,6 @@ export default function Page() {
         },
         {
           h2: "Les grandes vitrines",
-          videos: ["DcMDIG1oYLW"],
           p: [
             "Selon la taille de la vitrine, la pose demande plusieurs poseurs ou un équipement à ventouses : j'organise le remplacement en fonction des moyens nécessaires, et la façade reste sécurisée en attendant.",
           ],

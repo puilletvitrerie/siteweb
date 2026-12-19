@@ -42,10 +42,6 @@ const post: Post = {
       ]
     },
     {
-      "videos": ["DaZ5B1fKJD-", "porte-immeuble-8-mm-feuillete-44-2"],
-      "titre": "En vidéo"
-    },
-    {
       "h2": "Et si la porte du hall ne ferme plus ?"
     },
     {

@@ -13,9 +13,7 @@ export type Ville = {
   // Chantiers réellement réalisés dans cette ville (photos avant/après).
   chantiers?: { avant: string; apres: string; ratio: number; caption: string }[];
   // Texte explicatif en bas de page (titre + paragraphes), lié à un vrai chantier de la ville.
-  texte?: { h2: string; p: string[]; liens?: { href: string; label: string }[]; videos?: string[] }[];
-  // Vidéos de chantiers réalisés dans cette ville (identifiants de lib/videos.ts).
-  videos?: string[];
+  texte?: { h2: string; p: string[]; liens?: { href: string; label: string }[] }[];
 };
 
 const R = (n: number, ratio: number, caption: string) => ({
@@ -143,7 +141,6 @@ export const VILLES: Ville[] = [
     texte: [
       {
         h2: "C'est quoi un vitrage armé ?",
-        videos: ["vitrages-armes-menuiserie-fer"],
         p: [
           "Un vitrage armé, c'est un verre dans lequel un grillage de fils d'acier a été noyé au moment de sa fabrication, quand le verre était encore chaud. Le grillage fait partie du verre : on le voit à l'intérieur, mais on ne peut pas le toucher. Il existe en petites mailles et en grandes mailles.",
           "Son rôle : si le verre casse, le grillage retient les morceaux. Les éclats ne tombent pas, le vitrage reste en place et l'ouverture reste fermée en attendant le remplacement.",
@@ -211,7 +208,6 @@ export const VILLES: Ville[] = [
   },
   {
     slug: "bron",
-    videos: ["bron-porte-hall"],
     nom: "Bron",
     cp: "69500",
     publie: true,
@@ -225,7 +221,6 @@ export const VILLES: Ville[] = [
   },
   {
     slug: "rillieux-la-pape",
-    videos: ["DcMDIG1oYLW"],
     nom: "Rillieux-la-Pape",
     cp: "69140",
     publie: true,
@@ -315,7 +310,6 @@ export const VILLES: Ville[] = [
   },
   {
     slug: "ecully",
-    videos: ["stopsol-ecully"],
     nom: "Écully",
     cp: "69130",
     publie: true,
@@ -362,7 +356,6 @@ export const VILLES: Ville[] = [
   },
   {
     slug: "oullins",
-    videos: ["oullins-bas-porte-allee"],
     nom: "Oullins",
     cp: "69600",
     publie: true,
@@ -454,7 +447,6 @@ export const VILLES: Ville[] = [
   },
   {
     slug: "saint-fons",
-    videos: ["Dg43G8noIdw"],
     nom: "Saint-Fons",
     cp: "69190",
     publie: true,

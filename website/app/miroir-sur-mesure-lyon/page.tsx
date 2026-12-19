@@ -58,7 +58,6 @@ export default function Page() {
         },
         {
           h2: "Remplacement d'un miroir cassé",
-          videos: ["DWjsAuKCEiy", "DWg5JDaK7id", "Dd4CGY7h-Es"],
           p: [
             "Dans un hall de copropriété, un miroir cassé ou abîmé dépareille toute l'entrée. Je le remplace à l'identique, aux mêmes dimensions et avec la même finition, comme dans ce hall du 7e arrondissement de Lyon entre deux poteaux en bois.",
           ],

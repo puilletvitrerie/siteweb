@@ -52,7 +52,6 @@ export default function Page() {
         },
         {
           h2: "Un chantier réel",
-          videos: ["DbYf72-IeeT", "Dgp4WpJBldX"],
           p: ["À Saint-Genis-les-Ollières, j'ai remplacé un double vitrage cassé sur une fenêtre PVC, sans toucher à la fenêtre : photos avant / après sur la page de la ville."],
         },
       ]}

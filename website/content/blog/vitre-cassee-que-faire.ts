@@ -33,7 +33,6 @@ const post: Post = {
         "En attendant, je peux sécuriser l'ouverture le jour même avec une plaque OSB, y compris le week-end, quand les fournisseurs de verre sont fermés.",
       ],
     },
-    { videos: ["DfxaK8woO5o", "urgence-vitre-cassee-pompiers"], titre: "En vidéo" },
     { h2: "Et en copropriété ?" },
     {
       p: "Pour une porte de hall ou une vitre des parties communes, prévenez votre syndic ou votre régie. Je peux intervenir directement : je me rends sur place en toute autonomie, je prends les mesures et je transmets un devis clair et détaillé.",

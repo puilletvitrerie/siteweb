@@ -23,7 +23,6 @@ const post: Post = {
     {
       p: "C'est un vitrage fait de deux feuilles de verre collées entre elles par un film plastique transparent très résistant. Quand il casse, il se fissure en toile d'araignée, mais les morceaux restent collés au film : pas d'éclats qui tombent sur les passants, et l'ouverture reste fermée jusqu'au remplacement. Un verre ordinaire, lui, se brise en morceaux tranchants qui tombent.",
     },
-    { videos: ["oullins-bas-porte-allee"], titre: "En vidéo" },
     { h2: "Comment lire 33.2, 44.2 ou 55.2" },
     {
       p: "Les deux premiers chiffres donnent l'épaisseur de chacune des deux feuilles de verre, en millimètres. Le chiffre après le point donne le nombre de films collés entre les deux verres. Chaque film fait 0,38 mm : le « .2 » veut donc dire deux films, soit 0,76 mm de film en tout.",
@@ -65,7 +64,6 @@ const post: Post = {
     {
       p: "Concrètement, quand le vitrage d'une porte de hall casse, je ne repose pas un verre simple de 6 ou 8 mm comme avant : je fais une remise aux normes en feuilleté 44.2, en gardant la menuiserie. Et quand le vitrage d'origine est déjà un feuilleté imprimé, opale ou en double vitrage, je le remplace à l'identique, pour que la porte garde exactement son aspect.",
     },
-    { videos: ["porte-immeuble-8-mm-feuillete-44-2"], titre: "En vidéo" },
     { h2: "Mes chantiers en verre feuilleté" },
     {
       galerie: [
@@ -107,7 +105,6 @@ const post: Post = {
         },
       ],
     },
-    { videos: ["DYPpwezoNDU", "DcMDIG1oYLW", "DehXr88oqIK"], titre: "En vidéo" },
     { h2: "Combien de temps pour remplacer un feuilleté ?" },
     {
       p: "Le feuilleté est fabriqué sur mesure : il est posé sous 24 à 72 heures après la prise de mesures. Un feuilleté fissuré tient souvent en place en attendant. Si l'ouverture n'est plus sûre, je la sécurise le jour même avec une plaque OSB, 7j/7.",

@@ -27,7 +27,6 @@ export default function Page() {
       sections={[
         {
           h2: "Comment se passe une intervention",
-          videos: ["DaZ5B1fKJD-", "DdjinFqKpuG", "Da7wbV2Ioz9"],
           ul: [
             "Vous m'envoyez l'adresse et la description du problème, avec une photo si vous l'avez.",
             "Je me rends sur place en autonomie : si personne n'est disponible pour m'accueillir, je sonne chez un copropriétaire pour me faire ouvrir.",
@@ -37,7 +36,6 @@ export default function Page() {
         },
         {
           h2: "Ce que j'ai en stock dans le camion",
-          videos: ["DgXz2qUI3Sh"],
           p: ["Pour les urgences, les parties communes ou les logements occupés, j'ai en permanence ces vitrages dans le camion, ce qui permet de remplacer le verre juste après la demande du gestionnaire :"],
           ul: ["Vitrage clair (3 et 4 mm)", "Verre armé à grandes mailles", "Verre feuilleté", "Verre imprimé (77 et 200)", "Verre martelé"],
         },
@@ -56,7 +54,6 @@ export default function Page() {
         },
         {
           h2: "Portes d'immeuble : remise aux normes en feuilleté",
-          videos: ["porte-immeuble-8-mm-feuillete-44-2", "Dgp4WpJBldX"],
           p: [
             "Sur certaines portes anciennes, on trouve encore du verre simple de 6 ou 8 mm. Lors d'un remplacement, je propose de passer au verre feuilleté 44.2 : en cas de choc, il se fissure mais reste en place grâce à son film, personne ne se blesse et la porte reste fermée jusqu'au remplacement.",
             "Pour les portes de hall en verre décoratif, je remplace à l'identique (imprimé, martelé, dépoli) pour garder le même aspect et l'intimité du hall.",

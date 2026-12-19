@@ -1,5 +1,4 @@
 import Link from "next/link";
-import VideosChantier from "@/components/VideosChantier";
 
 // Modèle commun des pages de services (urgence, remplacement, double vitrage, prix) :
 // fil d'Ariane, phrase-réponse en tête (lue par Google et les assistants IA), sections, FAQ, date de mise à jour, appel.
@@ -13,8 +12,6 @@ export type Section = {
   p?: string[];
   ul?: string[];
   table?: { head: string[]; rows: string[][] };
-  // Vidéos de chantier (identifiants de lib/videos.ts) affichées à la fin de la section.
-  videos?: string[];
 };
 
 export type SeoPageProps = {
@@ -161,7 +158,6 @@ export default function SeoPage(p: SeoPageProps) {
                 </table>
               </div>
             )}
-            {s.videos && s.videos.length > 0 && <VideosChantier ids={s.videos} />}
           </section>
         ))}
 
