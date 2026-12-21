@@ -442,6 +442,7 @@ export const VILLES: Ville[] = [
       "À Saint-Priest, dans l'Est lyonnais, je remplace les vitrages cassés des logements, des immeubles et des locaux d'activité. Un simple vitrage est remplacé en moins de 2 heures en urgence ; un double vitrage ou un feuilleté, fabriqué sur mesure, est posé sous 24 à 72 heures.",
     voisines: ["Bron", "Vénissieux", "Chassieu", "Mions", "Corbas", "Genas"],
     chantiers: [
+      V("saint-priest-porte-feuillete", 1040 / 1300, "Saint-Priest : vitrage feuilleté de porte de hall explosé par un coup de pied, remplacé en moins de 24 h"),
       V("saint-priest-opale", 1024 / 1300, "Saint-Priest : vitrage feuilleté opale de clôture fissuré dans une résidence, remplacé à l'identique"),
     ],
   },

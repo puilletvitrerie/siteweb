@@ -31,7 +31,7 @@ export default function Page() {
       video={{
         src: "/videos/porte-immeuble-feuillete-coup-de-pied.mp4",
         poster: "/assets/services/porte-immeuble-feuillete-coup-de-pied-video.jpg",
-        title: "Porte d'immeuble : vitrage feuilleté explosé par un coup de pied, remplacé en moins de 24 h",
+        title: "Saint-Priest : vitrage feuilleté de porte d'immeuble explosé par un coup de pied, remplacé en moins de 24 h",
         date: "2026-12-21",
       }}
       sections={[
