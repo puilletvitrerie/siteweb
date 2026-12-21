@@ -28,6 +28,12 @@ export default function Page() {
         { title: "Vaulx-en-Velin : vitrage de 8 mm remplacé par un feuilleté 44.2", before: "/assets/services/feuillete-44-2-avant.jpg", after: "/assets/services/feuillete-44-2-apres.jpg" },
         { title: "Bourgoin-Jallieu : feuilleté imprimé 200 remplacé sur une porte d'immeuble", before: "/assets/services/feuillete-imprime-200-avant.jpg", after: "/assets/services/feuillete-imprime-200-apres.jpg" },
       ]}
+      video={{
+        src: "/videos/porte-immeuble-feuillete-coup-de-pied.mp4",
+        poster: "/assets/services/porte-immeuble-feuillete-coup-de-pied-video.jpg",
+        title: "Porte d'immeuble : vitrage feuilleté explosé par un coup de pied, remplacé en moins de 24 h",
+        date: "2026-12-21",
+      }}
       sections={[
         {
           h2: "Que signifie 44.2 ?",

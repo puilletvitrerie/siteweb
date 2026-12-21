@@ -1,4 +1,5 @@
 import Link from "next/link";
+import VideoPresentation from "@/components/VideoPresentation";
 
 // Modèle commun des pages de services (urgence, remplacement, double vitrage, prix) :
 // fil d'Ariane, phrase-réponse en tête (lue par Google et les assistants IA), sections, FAQ, date de mise à jour, appel.
@@ -29,6 +30,8 @@ export type SeoPageProps = {
   service?: { name: string; description: string };
   // Optionnel : chantiers avant / après affichés sous les boutons d'appel.
   gallery?: { title: string; before: string; after: string }[];
+  // Optionnel : une vidéo de chantier (format téléphone) lue directement sur la page, sous les photos.
+  video?: { src: string; poster: string; title: string; date: string };
   // Optionnel : bouton e-mail (ex. ordre de service des gestionnaires).
   email?: { label: string; subject: string; body: string };
 };
@@ -61,6 +64,19 @@ export default function SeoPage(p: SeoPageProps) {
             url: `${SITE}${p.path}`,
             provider: { "@id": `${SITE}/#entreprise` },
             areaServed: { "@type": "City", name: "Lyon" },
+          },
+        ]
+      : []),
+    ...(p.video
+      ? [
+          {
+            "@context": "https://schema.org",
+            "@type": "VideoObject",
+            name: p.video.title,
+            description: p.video.title,
+            thumbnailUrl: `${SITE}${p.video.poster}`,
+            contentUrl: `${SITE}${p.video.src}`,
+            uploadDate: p.video.date,
           },
         ]
       : []),
@@ -131,6 +147,13 @@ export default function SeoPage(p: SeoPageProps) {
               <Link href="/realisations" style={{ color: C.blueDark, fontWeight: 700, textDecoration: "underline", textUnderlineOffset: 3 }}>Voir tous mes chantiers en photos →</Link>
             </p>
           </section>
+        )}
+
+        {p.video && (
+          <figure style={{ margin: "32px auto 0", maxWidth: 360 }}>
+            <VideoPresentation src={p.video.src} poster={p.video.poster} title={p.video.title} aspectRatio="9 / 16" />
+            <figcaption style={{ padding: "12px 4px 0", fontSize: 15, fontWeight: 700, textAlign: "center" }}>{p.video.title}</figcaption>
+          </figure>
         )}
 
         {p.sections.map((s) => (
