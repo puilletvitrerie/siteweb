@@ -95,7 +95,8 @@ export default function AProposPage() {
             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-6">Un artisan à votre service</h2>
             <p className="text-xl text-gray-600 leading-relaxed mb-6">
               Basé à Francheville (69340), Puillet Vitrerie intervient sur Lyon et toute l'agglomération lyonnaise
-              pour tous vos besoins en vitrerie.
+              pour tous vos besoins en vitrerie.{" "}
+              <Link href="/vitrier/francheville" className="underline underline-offset-4">Voir la page vitrier à Francheville</Link>
             </p>
             <p className="text-lg text-gray-600 leading-relaxed">
               Spécialisé dans le remplacement à l'identique de tous types de vitrages, nous mettons notre

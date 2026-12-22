@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ ville: st
   const v = getVille((await params).ville);
   if (!v) return {};
   return {
-    title: `Vitrier à ${v.nom}${v.cp.length === 5 ? ` (${v.cp})` : ""} · Remplacement de vitrage et dépannage`,
+    title: `Vitrier à ${v.nom}${v.cp.length === 5 ? ` (${v.cp})` : ""} · 7j/7`,
     description: `Vitrier miroitier à ${v.nom} : vitre cassée, double vitrage, vitrage feuilleté, porte d'immeuble, vitrine, miroir. Simple vitrage en moins de 2 h, devis gratuit, 7j/7.`,
     alternates: { canonical: `/vitrier/${v.slug}` },
   };
@@ -143,7 +143,7 @@ export default async function VillePage({ params }: { params: Promise<{ ville: s
                 ))}
                 {bloc.liens && bloc.liens.length > 0 && (
                   <div style={{ margin: "4px 0 24px" }}>
-                    <div style={{ fontWeight: 700, fontSize: 15, marginBottom: 8 }}>Voir en photos :</div>
+                    <div style={{ fontWeight: 700, fontSize: 15, marginBottom: 8 }}>À lire aussi :</div>
                     <div className="flex flex-wrap gap-2">
                       {bloc.liens.map((l) => (
                         <Link key={l.href} href={l.href} style={{ border: "1px solid var(--color-line)", background: "#fff", borderRadius: 999, padding: "8px 14px", fontSize: 14, fontWeight: 600, color: "var(--color-ink)" }}>

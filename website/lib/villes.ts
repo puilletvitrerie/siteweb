@@ -305,6 +305,36 @@ export const VILLES: Ville[] = [
       "Puillet Vitrerie est installée à Francheville : j'y interviens très rapidement. Je remplace tous types de vitrages, y compris sur les fenêtres anciennes en bois, avec une pose au mastic traditionnel.",
     voisines: ["Tassin-la-Demi-Lune", "Craponne", "Sainte-Foy-lès-Lyon", "Chaponost", "Lyon 5e"],
     chantiers: [S("mastic", 1100 / 1183, "Francheville : vitre fendue remplacée et posée au mastic traditionnel")],
+    texte: [
+      {
+        h2: "Votre vitrier est installé à Francheville",
+        p: [
+          "Je m'appelle Léo Puillet et je suis artisan vitrier. Puillet Vitrerie est installée au 42 avenue du Chater, à Francheville. Quand vous m'appelez, vous parlez directement à l'artisan qui viendra chez vous : je travaille seul, de la prise de mesures à la pose, sans sous-traitance.",
+          "Être sur place me permet de venir vite voir une vitre cassée ou un double vitrage embué à Francheville, et aussi chez nos voisins de Chaponost, Craponne, Tassin-la-Demi-Lune et Sainte-Foy-lès-Lyon. Mon camion transporte du verre en stock : un simple vitrage est recoupé et posé sur place.",
+        ],
+        liens: [
+          { href: "/a-propos", label: "Qui je suis" },
+          { href: "/vitrier-urgence-lyon", label: "Vitre cassée : dépannage en urgence" },
+        ],
+      },
+      {
+        h2: "Une vitre fendue posée au mastic à Francheville",
+        p: [
+          "Sur cette fenêtre ancienne en bois, la vitre était fendue. Je l'ai remplacée et posée au mastic traditionnel, sans changer la fenêtre : seul le vitrage est neuf.",
+          "Pour ce type de pose, je retire l'ancien mastic et le verre abîmé, je nettoie la feuillure, l'encoche du bois qui reçoit la vitre, puis je pose le nouveau verre et j'applique le mastic en biseau. Une fois sec, le mastic peut être peint de la couleur de la fenêtre.",
+        ],
+        liens: [
+          { href: "/blog/pose-au-mastic-traditionnel", label: "La pose au mastic, étape par étape" },
+          { href: "/realisations", label: "Toutes mes réalisations en images" },
+        ],
+      },
+      {
+        h2: "Comment demander un devis ?",
+        p: [
+          "Envoyez-moi une photo de la vitre avec ses dimensions, ou appelez-moi au 06 50 44 06 73. Si besoin, je passe prendre les mesures : le déplacement pour établir le devis est gratuit et le devis est sans engagement.",
+        ],
+      },
+    ],
   },
   {
     slug: "ecully",
