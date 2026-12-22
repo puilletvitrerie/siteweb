@@ -5,7 +5,7 @@ const post: Post = {
   "title": "Vitrier ou miroitier : quelle différence, et qui appeler à Lyon ?",
   "description": "Vitrier ou miroitier : qui remplace une vitre cassée, qui pose un miroir sur mesure ? Un artisan de Lyon qui fait les deux vous explique la différence.",
   "date": "2026-12-22",
-  "publie": false,
+  "publie": true,
   "image": "/assets/artisan-camion.jpeg",
   "imageAlt": "Léo Puillet, artisan vitrier miroitier, devant son camion Puillet Vitrerie",
   "body": [
