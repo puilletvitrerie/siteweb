@@ -5,7 +5,7 @@ const post: Post = {
   "title": "Porte vitrée d'immeuble vandalisée : les étapes de la remise en état",
   "description": "Porte de hall vandalisée : qui prévenir, comment sécuriser l'entrée et remplacer le vitrage sans changer la porte. Les étapes, avec un exemple réel à Lyon 7e.",
   "date": "2027-01-05",
-  "publie": false,
+  "publie": true,
   "image": "/assets/realisations/03-avant.jpg",
   "imageAlt": "Porte vitrée d'immeuble vandalisée avant remplacement",
   "avantApresEnHaut": {

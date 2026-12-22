@@ -30,7 +30,7 @@ Règles de rédaction :
 | 11bis | 2026-12-16 | Cambriolage pendant les fêtes : que faire si une vitre est cassée ? (chantier Écully) | Validé (en ligne le 16/12) |
 | 12 | 2026-12-22 | Vitrier ou miroitier : quelle différence, et qui appeler à Lyon ? (ancien titre : Vitrier miroitier à Lyon) | Validé (en ligne le 22/12, réécrit le 22/12) |
 | 13 | 2026-12-29 | Verre armé : où on le trouve encore et par quoi le remplacer | Validé (en ligne le 29/12, allongé le 22/12) |
-| 14 | 2027-01-05 | Porte vitrée d'immeuble vandalisée : les étapes de la remise en état | Brouillon allongé le 22/12 (environ 600 à 700 mots), à relire |
+| 14 | 2027-01-05 | Porte vitrée d'immeuble vandalisée : les étapes de la remise en état | Validé (en ligne le 05/01, allongé le 22/12) |
 | 15 | 2027-01-12 | Remplacer un vitrage sans changer la fenêtre : c'est possible ? | Brouillon allongé le 22/12 (environ 600 à 700 mots), à relire |
 | 16 | 2027-01-19 | Verre feuilleté ou trempé : quelle différence, lequel choisir ? | Brouillon allongé le 22/12 (environ 600 à 700 mots), à relire |
 | 17 | 2027-01-26 | Chantier à Lyon 7e : une vitrine remplacée, de l'OSB au verre neuf | Brouillon allongé le 22/12 (environ 600 à 700 mots), à relire |
