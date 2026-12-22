@@ -6,8 +6,8 @@ const post: Post = {
   "description": "Vitrier miroitier à Lyon et dans toute la métropole, notamment l'Est lyonnais : vitres cassées, doubles vitrages, portes d'immeuble, vitrines, miroirs. Devis gratuit.",
   "date": "2026-12-22",
   "publie": false,
-  "image": "/assets/camion-paysage.jpeg",
-  "imageAlt": "Camion de l'artisan vitrier Puillet Vitrerie",
+  "image": "/assets/artisan-camion.jpeg",
+  "imageAlt": "Léo Puillet, artisan vitrier miroitier, devant son camion Puillet Vitrerie",
   "body": [
     {
       "p": "J'interviens dans tout Lyon et sa métropole, et très souvent dans l'Est lyonnais : c'est là que j'ai le plus d'interventions pour des vitrages cassés. J'interviens dans un rayon d'environ 60 km autour de Lyon."
