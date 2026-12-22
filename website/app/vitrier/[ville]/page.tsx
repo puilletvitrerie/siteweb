@@ -85,6 +85,10 @@ export default async function VillePage({ params }: { params: Promise<{ ville: s
             <p style={{ margin: "0 0 20px" }}>
               J&apos;interviens chez les particuliers, dans les immeubles pour le compte des syndics et des régies, et dans les commerces. Je me rends sur place en toute autonomie, je prends les mesures et j&apos;envoie un devis clair et détaillé.
             </p>
+            {v.photoGauche && (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={v.photoGauche.src} alt={v.photoGauche.alt} loading="lazy" className="w-full rounded-2xl" style={{ aspectRatio: "4 / 3", objectFit: "cover", objectPosition: v.photoGauche.position }} />
+            )}
           </div>
           <div className="grid gap-4">
             {v.chantiers && v.chantiers.length > 0 && (

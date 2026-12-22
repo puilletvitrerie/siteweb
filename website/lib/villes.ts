@@ -10,6 +10,8 @@ export type Ville = {
   intro: string;
   voisines: string[];
   photo?: { src: string; alt: string };
+  // Photo affichée sous le texte de gauche (cadrage 4/3), pour équilibrer les deux colonnes.
+  photoGauche?: { src: string; alt: string; position?: string };
   // Chantiers réellement réalisés dans cette ville (photos avant/après).
   chantiers?: { avant: string; apres: string; ratio: number; caption: string }[];
   // Texte explicatif en bas de page (titre + paragraphes), lié à un vrai chantier de la ville.
@@ -305,6 +307,11 @@ export const VILLES: Ville[] = [
       "Puillet Vitrerie est installée à Francheville : j'y interviens très rapidement. Je remplace tous types de vitrages, y compris sur les fenêtres anciennes en bois, avec une pose au mastic traditionnel.",
     voisines: ["Tassin-la-Demi-Lune", "Craponne", "Sainte-Foy-lès-Lyon", "Chaponost", "Lyon 5e"],
     chantiers: [S("mastic", 1100 / 1183, "Francheville : vitre fendue remplacée et posée au mastic traditionnel")],
+    photoGauche: {
+      src: "/assets/artisan-camion-900.webp",
+      alt: "Léo Puillet, artisan vitrier à Francheville, devant son camion Puillet Vitrerie",
+      position: "50% 57%",
+    },
     texte: [
       {
         h2: "Votre vitrier est installé à Francheville",
