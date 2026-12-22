@@ -28,7 +28,7 @@ Règles de rédaction :
 | 10bis | 2026-12-16 | Vitrage rayé : peut-on enlever une rayure sur une vitre ? | Validé (en ligne le 16/12, sans photo) |
 | 11 | 2026-12-15 | Combien de temps pour remplacer un vitrage ? Les délais expliqués | Validé (en ligne le 17/12, allongé le 17/12) |
 | 11bis | 2026-12-16 | Cambriolage pendant les fêtes : que faire si une vitre est cassée ? (chantier Écully) | Validé (en ligne le 16/12) |
-| 12 | 2026-12-22 | Vitrier miroitier à Lyon | Brouillon prêt, à relire |
+| 12 | 2026-12-22 | Vitrier ou miroitier : quelle différence, et qui appeler à Lyon ? (ancien titre : Vitrier miroitier à Lyon) | Réécrit le 22/12, à relire |
 | 13 | 2026-12-29 | Verre armé : où on le trouve encore et par quoi le remplacer | Brouillon prêt, à relire |
 | 14 | 2027-01-05 | Porte vitrée d'immeuble vandalisée : les étapes de la remise en état | Brouillon prêt, à relire |
 | 15 | 2027-01-12 | Remplacer un vitrage sans changer la fenêtre : c'est possible ? | Brouillon prêt, à relire |
