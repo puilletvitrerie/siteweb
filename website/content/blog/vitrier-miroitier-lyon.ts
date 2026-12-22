@@ -40,7 +40,7 @@ const post: Post = {
       "p": "À l'origine, le miroitier est l'artisan des miroirs. Aujourd'hui, le mot désigne plus largement le travail du verre sur mesure, et c'est pour ça que les deux métiers sont souvent réunis dans la même entreprise."
     },
     {
-      "p": "Pour un miroir, tout se joue à la prise de mesures. Un mur n'est jamais parfaitement droit : je vérifie les angles, les niveaux, les prises, les interrupteurs et la robinetterie. Vous choisissez ensuite les bords, simples, polis ou biseautés, et les découpes ou perçages nécessaires. Le miroir est fabriqué aux bonnes dimensions, puis je viens le poser."
+      "p": "Pour un miroir, tout se joue à la prise de mesures. Un mur n'est jamais parfaitement droit : je vérifie les angles, les niveaux, et s'il faut faire des encoches, par exemple autour d'une prise. Vous choisissez ensuite les bords : bruts, polis ou biseautés. Le miroir est fabriqué aux bonnes dimensions, puis je viens le poser."
     },
     {
       "ul": [
@@ -91,7 +91,7 @@ const post: Post = {
       "h2": "Que préparer avant d'appeler ?"
     },
     {
-      "p": "Une photo d'ensemble, l'adresse et des dimensions approximatives suffisent pour commencer. Pour une vitre, dites-moi si c'est une fenêtre, une porte ou une vitrine. Pour un miroir, précisez la pièce et s'il y a des prises ou un robinet à contourner. Pas besoin de connaître le nom du verre : je m'en occupe sur place."
+      "p": "Une photo d'ensemble, l'adresse et des dimensions approximatives suffisent pour commencer. Pour une vitre, dites-moi si c'est une fenêtre, une porte ou une vitrine. Pour un miroir, précisez la pièce et s'il y a des prises à contourner. Pas besoin de connaître le nom du verre : je m'en occupe sur place."
     },
     {
       "h2": "Où j'interviens"
