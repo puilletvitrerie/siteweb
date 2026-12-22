@@ -15,7 +15,7 @@ export const REALISATIONS = [
   { n: "09", title: "Fenêtre ancienne de cage d'escalier", meta: "Vitrage martelé posé au mastic, à l'identique", tag: "Copropriété", ratio: 1091 / 1300 },
   { n: "11", title: "Vitrine de hall d'immeuble", meta: "Remplacement du grand vitrage fixe", tag: "Copropriété", ratio: 1 },
   { n: "14", title: "Local poubelle à Caluire-et-Cuire", meta: "Vitrage 4 mm remplacé, parclose en bois", tag: "Copropriété", ratio: 875 / 1000 },
-  { n: "13", title: "Porte d'immeuble à Vaulx-en-Velin", meta: "Remplacement du vitrage armé", tag: "Copropriété", ratio: 980 / 1000 },
+  { n: "13", title: "Porte d'immeuble à Lyon 4e", meta: "Remplacement du vitrage armé", tag: "Copropriété", ratio: 980 / 1000 },
   { n: "12", title: "Poêle à bois à la Croix-Rousse", meta: "Remplacement du verre de cheminée", tag: "Particulier", ratio: 1 },
 ].map((r) => ({ ...r, before: `/assets/realisations/${r.n}-avant.jpg`, after: `/assets/realisations/${r.n}-apres.jpg` }));
 

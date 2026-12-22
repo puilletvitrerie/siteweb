@@ -95,7 +95,7 @@ export default function Page() {
         body: "Bonjour,\n\nAdresse de l'immeuble :\nEmplacement du vitrage (porte de hall, cage d'escalier...) :\nContact sur place (facultatif) :\nN° d'ordre de service (si besoin) :\n\nPhoto en pièce jointe si possible.\n\nMerci,",
       }}
       gallery={[
-        { title: "Porte d'immeuble à Vaulx-en-Velin, vitrage armé", before: "/assets/realisations/13-avant.jpg", after: "/assets/realisations/13-apres.jpg" },
+        { title: "Porte d'immeuble à Lyon 4e, vitrage armé", before: "/assets/realisations/13-avant.jpg", after: "/assets/realisations/13-apres.jpg" },
         { title: "Local poubelle à Caluire-et-Cuire", before: "/assets/realisations/14-avant.jpg", after: "/assets/realisations/14-apres.jpg" },
         { title: "Porte d'entrée d'immeuble après vandalisme", before: "/assets/realisations/03-avant.jpg", after: "/assets/realisations/03-apres.jpg" },
         { title: "Vitrine de hall d'immeuble", before: "/assets/realisations/11-avant.jpg", after: "/assets/realisations/11-apres.jpg" },

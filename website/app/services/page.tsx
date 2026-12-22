@@ -39,7 +39,7 @@ export default function ServicesPage() {
           before: "/assets/realisations/13-avant.jpg",
           after: "/assets/realisations/13-apres.jpg",
           ratio: 980 / 1000,
-          caption: "Remplacement d'un vitrage armé sur une porte d'immeuble à Vaulx-en-Velin",
+          caption: "Remplacement d'un vitrage armé sur une porte d'immeuble à Lyon 4e",
         },
         {
           before: "/assets/realisations/14-avant.jpg",

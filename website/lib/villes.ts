@@ -149,7 +149,6 @@ export const VILLES: Ville[] = [
         liens: [
           { href: "/vitrier/lyon-4", label: "Verre armé de porte d'immeuble à Lyon 4e" },
           { href: "/vitrier/irigny", label: "Verre armé grande maille à Irigny" },
-          { href: "/vitrier/vaulx-en-velin", label: "Verre armé de porte d'immeuble à Vaulx-en-Velin" },
           { href: "/realisations", label: "Toutes mes réalisations en images" },
           { href: "/catalogue", label: "Tous les types de verre" },
         ],
@@ -193,7 +192,6 @@ export const VILLES: Ville[] = [
     voisines: ["Villeurbanne", "Décines-Charpieu", "Bron", "Rillieux-la-Pape", "Meyzieu"],
     chantiers: [
       S("feuillete-44-2", 870 / 1300, "Vaulx-en-Velin : remise aux normes, vitrage de 8 mm remplacé par un feuilleté 44.2"),
-      R(13, 980 / 1000, "Vaulx-en-Velin : vitrage armé de porte d'immeuble remplacé"),
     ],
   },
   {
