@@ -5,7 +5,7 @@ const post: Post = {
   "title": "Verre armé : où on le trouve encore et par quoi le remplacer",
   "description": "Verre armé fissuré dans une cage d'escalier ou un local commun ? À quoi sert le grillage, et comment choisir entre l'identique et le verre feuilleté.",
   "date": "2026-12-29",
-  "publie": false,
+  "publie": true,
   "image": "/assets/villes/villeurbanne-arme-imprime-avant.jpg",
   "imageAlt": "Vitrages armés imprimés fissurés sur la fenêtre d'une cage d'escalier à Villeurbanne",
   "avantApresEnHaut": {
