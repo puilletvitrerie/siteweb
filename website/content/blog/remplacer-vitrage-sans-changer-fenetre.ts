@@ -5,7 +5,7 @@ const post: Post = {
   "title": "Remplacer un vitrage sans changer la fenêtre : c'est possible ?",
   "description": "Vitre cassée ou double vitrage embué : dans la plupart des cas, on remplace seulement le vitrage. Quand c'est possible, les limites et un exemple près de Lyon.",
   "date": "2027-01-12",
-  "publie": false,
+  "publie": true,
   "image": "/assets/realisations/08-avant.jpg",
   "imageAlt": "Double vitrage cassé sur une fenêtre PVC avant remplacement du vitrage seul",
   "avantApresEnHaut": {
