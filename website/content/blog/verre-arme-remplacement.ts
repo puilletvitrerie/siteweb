@@ -57,7 +57,7 @@ const post: Post = {
       "p": "À Irigny, par exemple, j'ai remplacé à l'identique des vitrages armés à grandes mailles dans le local à vélos d'un immeuble."
     },
     {
-      "p": "On peut aussi passer de grandes mailles à des petites mailles : le grillage garde le même rôle, retenir les morceaux quand le verre casse. C'est ce que j'ai fait à Villeurbanne, où deux vitrages armés étaient fissurés sur la fenêtre d'une cage d'escalier. L'ancienne menuiserie en fer a été conservée."
+      "p": "On peut aussi passer d'une grande à une petite maille : le grillage garde le même rôle, retenir les morceaux quand le verre casse. C'est ce que j'ai fait à Villeurbanne, où deux vitrages armés étaient fissurés sur la fenêtre d'une cage d'escalier. L'ancienne menuiserie en fer a été conservée."
     },
     {
       "instagram": "DhBCTDUhmH6"
