@@ -27,7 +27,7 @@ export default function Page() {
       video={{
         src: "/videos/bas-de-porte-immeuble-vitrage.mp4",
         poster: "/assets/services/bas-de-porte-immeuble-vitrage-video.jpg",
-        title: "Vitrage cassé en bas d'une porte d'immeuble, remplacé sans changer la porte",
+        title: "Remplacement d'un vitrage feuilleté en bas d'une porte d'immeuble",
         date: "2026-12-29",
       }}
       sections={[

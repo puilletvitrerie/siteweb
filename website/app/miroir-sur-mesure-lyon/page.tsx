@@ -31,7 +31,7 @@ export default function Page() {
       video={{
         src: "/videos/miroir-ascenseur-remplacement.mp4",
         poster: "/assets/services/miroir-ascenseur-remplacement-video.jpg",
-        title: "Miroir d'ascenseur cassé : dépose des morceaux et pose du miroir neuf",
+        title: "Remplacement d'un miroir d'ascenseur suite à une bagarre",
         date: "2026-12-29",
       }}
       sections={[
