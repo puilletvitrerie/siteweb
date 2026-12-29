@@ -112,7 +112,7 @@ export default async function VillePage({ params }: { params: Promise<{ ville: s
             {/* Vidéo sous le texte : elle remplit la colonne de gauche, plus courte que celle des photos. */}
             {v.video && (
               <>
-                <h2 style={{ fontSize: 24, fontWeight: 800, margin: "0 0 14px" }}>Une intervention à {v.nom} en vidéo</h2>
+                <h2 id="video" style={{ fontSize: 24, fontWeight: 800, margin: "0 0 14px", scrollMarginTop: 160 }}>Une intervention à {v.nom} en vidéo</h2>
                 <figure className="mx-auto max-w-[360px] md:max-w-[300px]">
                   <VideoPresentation src={v.video.src} embedUrl={embedUrl} poster={v.video.poster} title={v.video.title} aspectRatio="9 / 16" />
                   <figcaption style={{ padding: "12px 4px 0", fontSize: 15, lineHeight: 1.5, fontWeight: 700, textAlign: "center" }}>{v.video.title}</figcaption>

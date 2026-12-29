@@ -154,7 +154,7 @@ export default function SeoPage(p: SeoPageProps) {
         )}
 
         {p.video && (
-          <figure style={{ margin: "32px auto 0", maxWidth: 360 }}>
+          <figure id="video" style={{ margin: "32px auto 0", maxWidth: 360, scrollMarginTop: 160 }}>
             <VideoPresentation src={p.video.src} poster={p.video.poster} title={p.video.title} aspectRatio="9 / 16" />
             <figcaption style={{ padding: "12px 4px 0", fontSize: 15, fontWeight: 700, textAlign: "center" }}>{p.video.title}</figcaption>
           </figure>
