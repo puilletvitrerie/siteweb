@@ -87,7 +87,7 @@ const post: Post = {
           avant: "/assets/villes/villeurbanne-arme-imprime-avant.jpg",
           apres: "/assets/villes/villeurbanne-arme-imprime-apres.jpg",
           ratio: 475 / 1080,
-          caption: "Villeurbanne : 3 vitrages armés imprimés fissurés remplacés à l'identique sur une fenêtre de cage d'escalier.",
+          caption: "Villeurbanne : 2 vitrages armés fissurés sur une fenêtre de cage d'escalier, remplacés par du verre armé à petites mailles.",
         },
       ],
     },

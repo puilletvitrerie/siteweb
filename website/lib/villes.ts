@@ -139,7 +139,7 @@ export const VILLES: Ville[] = [
     cp: "69100",
     publie: true,
     intro:
-      "Juste à côté de Lyon, Villeurbanne fait partie des communes où j'interviens le plus souvent, notamment sur les portes vitrées d'immeuble et les vitrages des parties communes. J'y ai récemment remplacé à l'identique trois vitrages armés imprimés fissurés sur la fenêtre d'une cage d'escalier d'immeuble, entre deux étages. Je remplace le vitrage sans toucher à la menuiserie : en moins de 2 heures pour un simple vitrage en urgence, sous 24 à 72 heures pour un vitrage sur mesure.",
+      "Juste à côté de Lyon, Villeurbanne fait partie des communes où j'interviens le plus souvent, notamment sur les portes vitrées d'immeuble et les vitrages des parties communes. J'y ai récemment remplacé deux vitrages armés fissurés suite à un acte de vandalisme, sur la fenêtre d'une cage d'escalier d'immeuble, entre deux étages. Je remplace le vitrage sans toucher à la menuiserie : en moins de 2 heures pour un simple vitrage en urgence, sous 24 à 72 heures pour un vitrage sur mesure.",
     voisines: ["Lyon 3e", "Lyon 6e", "Vaulx-en-Velin", "Bron", "Caluire-et-Cuire", "Décines-Charpieu"],
     video: {
       src: "/videos/villeurbanne-verre-arme-cage-escalier.mp4",
@@ -149,7 +149,7 @@ export const VILLES: Ville[] = [
       autres: ["Da7wbV2Ioz9", "DcbOYhoo9LT", "DbbbSo2IQ-7"],
     },
     chantiers: [
-      V("villeurbanne-arme-imprime", 475 / 1080, "Villeurbanne : 3 vitrages armés imprimés fissurés remplacés à l'identique sur une fenêtre de cage d'escalier"),
+      V("villeurbanne-arme-imprime", 475 / 1080, "Villeurbanne : 2 vitrages armés fissurés sur une fenêtre de cage d'escalier, remplacés par du verre armé à petites mailles"),
       R(2, 708 / 1300, "Villeurbanne : vitrage de porte d'entrée d'immeuble remplacé"),
       R(5, 609 / 1300, "Villeurbanne : vitrage de porte d'entrée d'immeuble remplacé"),
     ],
@@ -176,9 +176,9 @@ export const VILLES: Ville[] = [
         ],
       },
       {
-        h2: "Mon chantier à Villeurbanne : 3 vitrages armés imprimés dans une cage d'escalier",
+        h2: "Mon chantier à Villeurbanne : 2 vitrages armés dans une cage d'escalier",
         p: [
-          "Dans un immeuble de Villeurbanne, trois vitrages armés imprimés étaient fissurés sur la grande fenêtre de la cage d'escalier, entre deux étages. Je les ai remplacés à l'identique, avec le même grillage et le même relief, pour que la fenêtre garde son aspect d'origine et reste homogène avec les vitrages conservés. La menuiserie n'a pas été changée.",
+          "Dans un immeuble de Villeurbanne, deux vitrages armés imprimés étaient fissurés sur la grande fenêtre de la cage d'escalier, entre deux étages, suite à un acte de vandalisme. Les anciens vitrages étaient à grandes mailles, je les ai remplacés par du verre armé à petites mailles. Dans les deux cas, le grillage a le même rôle : quand le verre casse, il retient les morceaux en place. L'intervention s'est faite à l'échelle, sur une ancienne menuiserie en fer que j'ai conservée.",
           "Vous avez un verre armé fendu ou cassé, dans une copropriété ou chez vous ? Envoyez-moi une photo et les dimensions, ou appelez-moi : je me déplace gratuitement pour le devis.",
         ],
       },
