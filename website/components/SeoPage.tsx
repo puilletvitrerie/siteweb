@@ -1,5 +1,7 @@
 import Link from "next/link";
 import VideoPresentation from "@/components/VideoPresentation";
+import PlusInterventions from "@/components/PlusInterventions";
+import type { CodeReel } from "@/lib/reels";
 
 // Modèle commun des pages de services (urgence, remplacement, double vitrage, prix) :
 // fil d'Ariane, phrase-réponse en tête (lue par Google et les assistants IA), sections, FAQ, date de mise à jour, appel.
@@ -32,6 +34,8 @@ export type SeoPageProps = {
   gallery?: { title: string; before: string; after: string }[];
   // Optionnel : une vidéo de chantier (format téléphone) lue directement sur la page, sous les photos.
   video?: { src: string; poster: string; title: string; date: string };
+  // Optionnel : « Voir plus d'interventions » tout en bas, avec quelques vidéos Instagram d'autres chantiers.
+  autresVideos?: CodeReel[];
   // Optionnel : bouton e-mail (ex. ordre de service des gestionnaires).
   email?: { label: string; subject: string; body: string };
 };
@@ -209,6 +213,12 @@ export default function SeoPage(p: SeoPageProps) {
           Page mise à jour le <time dateTime={p.updated}>{fmt(p.updated)}</time> par Léo Puillet, vitrier.
         </p>
       </article>
+
+      {p.autresVideos && (
+        <div className="max-w-6xl mx-auto" style={{ marginTop: 48 }}>
+          <PlusInterventions reels={p.autresVideos} />
+        </div>
+      )}
     </div>
   );
 }

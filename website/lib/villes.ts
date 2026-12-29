@@ -2,6 +2,8 @@
 // Règle : uniquement des informations vraies (pas de chantier inventé dans une ville).
 // `publie: false` = visible seulement sur la version d'essai.
 
+import type { CodeReel } from "@/lib/reels";
+
 export type Ville = {
   slug: string;
   nom: string;
@@ -14,6 +16,10 @@ export type Ville = {
   photoGauche?: { src: string; alt: string; position?: string };
   // Chantiers réellement réalisés dans cette ville (photos avant/après).
   chantiers?: { avant: string; apres: string; ratio: number; caption: string }[];
+  // Vidéo d'un chantier réel de la ville, avec la voix de Léo, lue sur la page : fichier du site (`src`), ou vidéo de sa
+  // chaîne YouTube (`youtube`) quand le fichier contient une musique du commerce, interdite sur le site.
+  // `autres` : vidéos Instagram montrées en bas de page sous « Voir plus d'interventions ».
+  video?: { src?: string; youtube?: string; poster: string; title: string; date: string; autres: CodeReel[] };
   // Texte explicatif en bas de page (titre + paragraphes), lié à un vrai chantier de la ville.
   texte?: { h2: string; p: string[]; liens?: { href: string; label: string }[] }[];
 };
@@ -135,6 +141,13 @@ export const VILLES: Ville[] = [
     intro:
       "Juste à côté de Lyon, Villeurbanne fait partie des communes où j'interviens le plus souvent, notamment sur les portes vitrées d'immeuble et les vitrages des parties communes. J'y ai récemment remplacé à l'identique trois vitrages armés imprimés fissurés sur la fenêtre d'une cage d'escalier d'immeuble, entre deux étages. Je remplace le vitrage sans toucher à la menuiserie : en moins de 2 heures pour un simple vitrage en urgence, sous 24 à 72 heures pour un vitrage sur mesure.",
     voisines: ["Lyon 3e", "Lyon 6e", "Vaulx-en-Velin", "Bron", "Caluire-et-Cuire", "Décines-Charpieu"],
+    video: {
+      src: "/videos/villeurbanne-verre-arme-cage-escalier.mp4",
+      poster: "/assets/villes/villeurbanne-verre-arme-video.jpg",
+      title: "Remplacement de vitrages armés à Villeurbanne suite à un acte de vandalisme",
+      date: "2026-12-29",
+      autres: ["DcRFiu0Im4O", "DcbOYhoo9LT", "DbbbSo2IQ-7"],
+    },
     chantiers: [
       V("villeurbanne-arme-imprime", 475 / 1080, "Villeurbanne : 3 vitrages armés imprimés fissurés remplacés à l'identique sur une fenêtre de cage d'escalier"),
       R(2, 708 / 1300, "Villeurbanne : vitrage de porte d'entrée d'immeuble remplacé"),
@@ -192,6 +205,13 @@ export const VILLES: Ville[] = [
     intro:
       "J'interviens à Vaulx-en-Velin pour les particuliers et les copropriétés. Sur les portes d'immeuble, je remplace les vitrages cassés et je peux remettre aux normes les anciens vitrages en passant au feuilleté 44.2.",
     voisines: ["Villeurbanne", "Décines-Charpieu", "Bron", "Rillieux-la-Pape", "Meyzieu"],
+    video: {
+      src: "/videos/vaulx-en-velin-feuillete-44-2.mp4",
+      poster: "/assets/villes/vaulx-en-velin-feuillete-video.jpg",
+      title: "Remplacement d'un vitrage de 8 mm par un feuilleté 44.2 à Vaulx-en-Velin",
+      date: "2026-12-29",
+      autres: ["DcRFiu0Im4O", "DbbbSo2IQ-7", "DbWNGekK1LB"],
+    },
     chantiers: [
       S("feuillete-44-2", 870 / 1300, "Vaulx-en-Velin : remise aux normes, vitrage de 8 mm remplacé par un feuilleté 44.2"),
     ],
@@ -214,6 +234,13 @@ export const VILLES: Ville[] = [
     intro:
       "J'interviens à Bron chez les particuliers et dans les résidences : vitres cassées, doubles vitrages, portes vitrées, mais aussi garde-corps vitrés de balcon. Le vitrage est remplacé sans changer la structure existante.",
     voisines: ["Lyon 8e", "Vénissieux", "Saint-Priest", "Chassieu", "Villeurbanne"],
+    video: {
+      src: "/videos/bron-porte-copropriete-feuillete.mp4",
+      poster: "/assets/villes/bron-porte-copropriete-video.jpg",
+      title: "Remplacement à Bron d'un vitrage feuilleté fissuré par un caillou",
+      date: "2026-12-29",
+      autres: ["DdjinFqKpuG", "DbbbSo2IQ-7", "DbWNGekK1LB"],
+    },
     chantiers: [
       V("bron-hall", 839 / 1300, "Bron : vitrage de 4 mm remis aux normes par un feuilleté"),
       R(1, 1100 / 852, "Bron : panneau en verre opale de garde-corps de balcon remplacé"),
@@ -351,6 +378,13 @@ export const VILLES: Ville[] = [
     intro:
       "Écully est à quelques minutes de Francheville, où je suis installé, dans l'ouest lyonnais. J'y remplace les vitres cassées, les doubles vitrages embués et les vitrages de portes de résidence, sans changer la menuiserie. Mon camion transporte du verre en stock : un simple vitrage est recoupé et posé sur place, en moins de 2 heures en urgence.",
     voisines: ["Tassin-la-Demi-Lune", "Dardilly", "Champagne-au-Mont-d'Or", "Charbonnières-les-Bains", "Lyon 9e", "Lyon 5e"],
+    video: {
+      src: "/videos/ecully-vitrage-stopsol-cambriolage.mp4",
+      poster: "/assets/villes/ecully-stopsol-video.jpg",
+      title: "Remplacement d'un vitrage Stopsol à Écully suite à un cambriolage",
+      date: "2026-12-29",
+      autres: ["DbbbSo2IQ-7", "DcbOYhoo9LT", "DdjinFqKpuG"],
+    },
     chantiers: [
       V(
         "ecully-stopsol",
@@ -397,6 +431,13 @@ export const VILLES: Ville[] = [
     intro:
       "J'interviens à Oullins (aujourd'hui Oullins-Pierre-Bénite) pour les particuliers, les commerces du centre-ville et les copropriétés. Vitre cassée, double vitrage fissuré ou embué, vitrage de porte d'immeuble : je prends les mesures sur place et j'envoie un devis gratuit, dont le prix est le prix final.",
     voisines: ["Pierre-Bénite", "Sainte-Foy-lès-Lyon", "La Mulatière", "Saint-Genis-Laval", "Lyon 7e", "Francheville"],
+    video: {
+      src: "/videos/oullins-porte-hall-feuillete.mp4",
+      poster: "/assets/villes/oullins-porte-hall-video.jpg",
+      title: "Remplacement d'un vitrage feuilleté à Oullins-Pierre-Bénite suite à un coup de pied",
+      date: "2026-12-29",
+      autres: ["DcRFiu0Im4O", "DbbbSo2IQ-7", "DcbOYhoo9LT"],
+    },
     chantiers: [V("oullins-porte-hall", 975 / 1300, "Oullins-Pierre-Bénite : vitrage cassé de la porte du hall d'un immeuble, remplacé par un verre feuilleté 44.2")],
   },
   {
@@ -407,6 +448,13 @@ export const VILLES: Ville[] = [
     intro:
       "Au sud de Lyon, j'interviens à Pierre-Bénite (commune d'Oullins-Pierre-Bénite) pour remplacer les vitrages cassés des logements, des parties communes et des locaux professionnels. Pour les portes d'immeuble, je pose du verre feuilleté 44.2, conforme aux exigences de sécurité.",
     voisines: ["Oullins", "Saint-Fons", "Irigny", "Saint-Genis-Laval", "Lyon 7e"],
+    video: {
+      src: "/videos/oullins-porte-hall-feuillete.mp4",
+      poster: "/assets/villes/oullins-porte-hall-video.jpg",
+      title: "Remplacement d'un vitrage feuilleté à Oullins-Pierre-Bénite suite à un coup de pied",
+      date: "2026-12-29",
+      autres: ["DdjinFqKpuG", "DbWNGekK1LB", "DbbbSo2IQ-7"],
+    },
     chantiers: [V("oullins-porte-hall", 975 / 1300, "Oullins-Pierre-Bénite : vitrage cassé de la porte du hall d'un immeuble, remplacé par un verre feuilleté 44.2")],
   },
   {
@@ -476,6 +524,13 @@ export const VILLES: Ville[] = [
     intro:
       "À Saint-Priest, dans l'Est lyonnais, je remplace les vitrages cassés des logements, des immeubles et des locaux d'activité. Un simple vitrage est remplacé en moins de 2 heures en urgence ; un double vitrage ou un feuilleté, fabriqué sur mesure, est posé sous 24 à 72 heures.",
     voisines: ["Bron", "Vénissieux", "Chassieu", "Mions", "Corbas", "Genas"],
+    video: {
+      src: "/videos/porte-immeuble-feuillete-coup-de-pied.mp4",
+      poster: "/assets/services/porte-immeuble-feuillete-coup-de-pied-video.jpg",
+      title: "Remplacement d'un vitrage feuilleté à Saint-Priest suite à un coup de pied",
+      date: "2026-12-21",
+      autres: ["DdjinFqKpuG", "DbbbSo2IQ-7", "DcbOYhoo9LT"],
+    },
     chantiers: [
       V("saint-priest-porte-feuillete", 1040 / 1300, "Saint-Priest : vitrage feuilleté de porte de hall explosé par un coup de pied, remplacé en moins de 24 h"),
       V("saint-priest-opale", 1024 / 1300, "Saint-Priest : vitrage feuilleté opale de clôture fissuré dans une résidence, remplacé à l'identique"),
@@ -489,6 +544,13 @@ export const VILLES: Ville[] = [
     intro:
       "J'interviens à Saint-Fons pour remplacer les vitres cassées des particuliers, des commerces et des immeubles. Pour les portes d'entrée de résidence, je remets aux normes les anciens vitrages en passant au feuilleté 44.2, en conservant la menuiserie.",
     voisines: ["Vénissieux", "Pierre-Bénite", "Feyzin", "Lyon 7e", "Lyon 8e"],
+    video: {
+      youtube: "vULwqQrGYj8",
+      poster: "/assets/villes/saint-fons-aerateur-video.jpg",
+      title: "Remplacement d'un vitrage imprimé avec aérateur à Saint-Fons",
+      date: "2026-12-16",
+      autres: ["DbWNGekK1LB", "DcRFiu0Im4O", "DbbbSo2IQ-7"],
+    },
     chantiers: [
       V(
         "saint-fons-aerateur",

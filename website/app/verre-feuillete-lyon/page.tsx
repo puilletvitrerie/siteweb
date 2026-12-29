@@ -80,7 +80,8 @@ export default function Page() {
         { q: "Quel délai pour un vitrage feuilleté ?", a: "Le feuilleté est fabriqué sur mesure : il est posé sous 24 à 72 heures. Si la vitre est cassée, je sécurise l'ouverture le jour même." },
         { q: "Existe-t-il du feuilleté décoratif ?", a: "Oui. Il existe du feuilleté imprimé, comme le modèle 200 que j'ai remplacé à l'identique sur une porte d'immeuble à Bourgoin-Jallieu." },
       ]}
-      updated="2026-11-17"
+      updated="2026-12-29"
+      autresVideos={["DdjinFqKpuG", "DcbOYhoo9LT", "DcRFiu0Im4O"]}
       related={[
         { href: "/vitrier/vaulx-en-velin", label: "Remise aux normes en feuilleté à Vaulx-en-Velin" },
         { href: "/vitrier-syndic-regie-lyon", label: "Vitrier pour syndics et régies" },

@@ -88,6 +88,7 @@ export default function Page() {
         { q: "Un copropriétaire peut-il vous contacter directement ?", a: "Les vitrages des parties communes relèvent de la copropriété : c'est le syndic ou la régie qui me mandate. Un copropriétaire peut prévenir son gestionnaire avec une photo, et me recommander auprès de lui." },
       ]}
       updated="2026-12-29"
+      autresVideos={["DdjinFqKpuG", "Da7wbV2Ioz9", "DcRFiu0Im4O"]}
       related={[
         { href: "/remplacement-vitre-lyon", label: "Remplacement de vitre à Lyon" },
         { href: "/vitrier-urgence-lyon", label: "Vitrier en urgence à Lyon, 7j/7" },
