@@ -12,7 +12,7 @@ const post: Post = {
     "avant": "/assets/villes/villeurbanne-arme-imprime-avant.jpg",
     "apres": "/assets/villes/villeurbanne-arme-imprime-apres.jpg",
     "ratio": 0.4398,
-    "caption": "Villeurbanne : vitrages armés imprimés fissurés, remplacés à l'identique dans une cage d'escalier."
+    "caption": "Villeurbanne : vitrages armés fissurés dans une cage d'escalier, remplacés par du verre armé à petites mailles."
   },
   "body": [
     {
@@ -54,7 +54,10 @@ const post: Post = {
       "p": "C'est souvent le bon choix pour une fenêtre composée de plusieurs carreaux, quand un seul est abîmé. On garde le même grillage et le même relief, et la fenêtre reste homogène."
     },
     {
-      "p": "À Villeurbanne, trois vitrages armés imprimés étaient fissurés sur la fenêtre d'une cage d'escalier. Je les ai remplacés à l'identique, sans changer la menuiserie. À Irigny, même travail dans le local à vélos d'un immeuble, avec du verre armé à grandes mailles."
+      "p": "À Irigny, par exemple, j'ai remplacé à l'identique des vitrages armés à grandes mailles dans le local à vélos d'un immeuble."
+    },
+    {
+      "p": "On peut aussi passer de grandes mailles à des petites mailles : le grillage garde le même rôle, retenir les morceaux quand le verre casse. C'est ce que j'ai fait à Villeurbanne, où deux vitrages armés étaient fissurés sur la fenêtre d'une cage d'escalier. L'ancienne menuiserie en fer a été conservée."
     },
     {
       "instagram": "DhBCTDUhmH6"
@@ -108,7 +111,7 @@ const post: Post = {
           "avant": "/assets/villes/villeurbanne-arme-imprime-avant.jpg",
           "apres": "/assets/villes/villeurbanne-arme-imprime-apres.jpg",
           "ratio": 0.4398,
-          "caption": "Villeurbanne : vitrages armés imprimés fissurés, remplacés à l'identique dans une cage d'escalier."
+          "caption": "Villeurbanne : vitrages armés fissurés dans une cage d'escalier, remplacés par du verre armé à petites mailles."
         },
         {
           "avant": "/assets/villes/irigny-arme-1-avant.jpg",
