@@ -12,7 +12,7 @@ const post: Post = {
     "avant": "/assets/villes/villeurbanne-arme-imprime-avant.jpg",
     "apres": "/assets/villes/villeurbanne-arme-imprime-apres.jpg",
     "ratio": 0.4398,
-    "caption": "Villeurbanne : vitrages armés imprimés d'une cage d'escalier, remplacés à l'identique."
+    "caption": "Villeurbanne : vitrages armés fissurés dans une cage d'escalier, remplacés par du verre armé à petites mailles."
   },
   "body": [
     {
@@ -35,10 +35,10 @@ const post: Post = {
       "p": "Dans presque tous les cas, je change seulement le verre. La porte ou la fenêtre reste en place."
     },
     {
-      "h2": "Chantier 1 : trois vitrages armés dans une cage d'escalier"
+      "h2": "Chantier 1 : deux vitrages armés dans une cage d'escalier"
     },
     {
-      "p": "Sur la grande fenêtre d'une cage d'escalier, entre deux étages, trois vitrages armés imprimés étaient fissurés. C'est un verre avec un grillage métallique à l'intérieur et une face en relief, très courant dans les immeubles anciens. Je les ai remplacés à l'identique, pour que la fenêtre reste homogène avec les carreaux conservés."
+      "p": "Sur la grande fenêtre d'une cage d'escalier, entre deux étages, deux vitrages armés imprimés étaient fissurés suite à un acte de vandalisme. C'est un verre avec un grillage métallique à l'intérieur et une face en relief, très courant dans les immeubles anciens. Les anciens étaient à grandes mailles, je les ai remplacés par du verre armé à petites mailles : le grillage garde le même rôle, retenir les morceaux quand le verre casse."
     },
     {
       "instagram": "DhBCTDUhmH6"
