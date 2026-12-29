@@ -10,9 +10,9 @@ export default function PlusInterventions({ reels }: { reels: CodeReel[] }) {
         Voir plus{" "}
         <span style={{ fontFamily: "var(--font-instrument-serif), Georgia, serif", fontStyle: "italic", fontWeight: 400 }}>d&apos;interventions</span>
       </h2>
-      <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-2 -mx-5 px-5 md:mx-0 md:px-0">
+      <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-pl-5 md:scroll-pl-0 pb-2 -mx-5 px-5 md:mx-0 md:px-0">
         {reels.map((id) => (
-          <div key={id} className="snap-start" style={{ flex: "1 0 290px", maxWidth: 374, borderRadius: 16, overflow: "hidden", background: "#fff", border: "1px solid var(--color-line)" }}>
+          <div key={id} className="snap-start shrink-0 grow basis-[305px] lg:basis-[290px]" style={{ maxWidth: 374, borderRadius: 16, overflow: "hidden", background: "#fff", border: "1px solid var(--color-line)" }}>
             <iframe
               src={`https://www.instagram.com/reel/${id}/embed`}
               title={`Vidéo Instagram : ${REELS[id]}`}

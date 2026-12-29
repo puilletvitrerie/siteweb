@@ -146,7 +146,7 @@ export const VILLES: Ville[] = [
       poster: "/assets/villes/villeurbanne-verre-arme-video.jpg",
       title: "Remplacement de vitrages armés à Villeurbanne suite à un acte de vandalisme",
       date: "2026-12-29",
-      autres: ["DcRFiu0Im4O", "DcbOYhoo9LT", "DbbbSo2IQ-7"],
+      autres: ["Da7wbV2Ioz9", "DcbOYhoo9LT", "DbbbSo2IQ-7"],
     },
     chantiers: [
       V("villeurbanne-arme-imprime", 475 / 1080, "Villeurbanne : 3 vitrages armés imprimés fissurés remplacés à l'identique sur une fenêtre de cage d'escalier"),
@@ -210,7 +210,7 @@ export const VILLES: Ville[] = [
       poster: "/assets/villes/vaulx-en-velin-feuillete-video.jpg",
       title: "Remplacement d'un vitrage de 8 mm par un feuilleté 44.2 à Vaulx-en-Velin",
       date: "2026-12-29",
-      autres: ["DcRFiu0Im4O", "DbbbSo2IQ-7", "DbWNGekK1LB"],
+      autres: ["DbbbSo2IQ-7", "Da7wbV2Ioz9", "DbWNGekK1LB"],
     },
     chantiers: [
       S("feuillete-44-2", 870 / 1300, "Vaulx-en-Velin : remise aux normes, vitrage de 8 mm remplacé par un feuilleté 44.2"),
@@ -436,7 +436,7 @@ export const VILLES: Ville[] = [
       poster: "/assets/villes/oullins-porte-hall-video.jpg",
       title: "Remplacement d'un vitrage feuilleté à Oullins-Pierre-Bénite suite à un coup de pied",
       date: "2026-12-29",
-      autres: ["DcRFiu0Im4O", "DbbbSo2IQ-7", "DcbOYhoo9LT"],
+      autres: ["DbbbSo2IQ-7", "DbWNGekK1LB", "DcbOYhoo9LT"],
     },
     chantiers: [V("oullins-porte-hall", 975 / 1300, "Oullins-Pierre-Bénite : vitrage cassé de la porte du hall d'un immeuble, remplacé par un verre feuilleté 44.2")],
   },
@@ -549,7 +549,7 @@ export const VILLES: Ville[] = [
       poster: "/assets/villes/saint-fons-aerateur-video.jpg",
       title: "Remplacement d'un vitrage imprimé avec aérateur à Saint-Fons",
       date: "2026-12-16",
-      autres: ["DbWNGekK1LB", "DcRFiu0Im4O", "DbbbSo2IQ-7"],
+      autres: ["DbWNGekK1LB", "Da7wbV2Ioz9", "DbbbSo2IQ-7"],
     },
     chantiers: [
       V(

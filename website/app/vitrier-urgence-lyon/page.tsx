@@ -78,7 +78,7 @@ export default function Page() {
         { q: "Mon assurance peut-elle payer le remplacement ?", a: "Si votre contrat habitation comprend la garantie bris de glace, le remplacement peut être pris en charge ; seule la franchise reste généralement à votre charge. Je vous indique les démarches." },
       ]}
       updated="2026-12-29"
-      autresVideos={["DcbOYhoo9LT", "DbWNGekK1LB", "DdjinFqKpuG"]}
+      autresVideos={["DdjinFqKpuG", "DcbOYhoo9LT", "DbWNGekK1LB"]}
       related={[
         { href: "/remplacement-vitre-lyon", label: "Remplacement de vitre à Lyon" },
         { href: "/double-vitrage-lyon", label: "Remplacement de double vitrage à Lyon" },
