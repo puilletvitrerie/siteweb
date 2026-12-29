@@ -76,6 +76,7 @@ export default function Page() {
         { q: "Intervenez-vous pour les copropriétés ?", a: "Oui. Je remplace les miroirs de hall et d'ascenseur pour le compte des syndics et des régies, avec un devis détaillé HT/TTC." },
       ]}
       updated="2026-12-29"
+      autresVideos={["Dd4CGY7h-Es", "DWjsAuKCEiy", "DWg5JDaK7id"]}
       related={[
         { href: "/vitrier/craponne", label: "Miroir convexe remplacé à Craponne" },
         { href: "/vitrier/lyon", label: "Chantiers réalisés à Lyon" },

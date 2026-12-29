@@ -3,6 +3,10 @@ import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { VILLES, villesVisibles, SHOW_DRAFTS_VILLES } from "@/lib/villes";
 import BeforeAfterGallery from "@/components/BeforeAfterGallery";
+import VideoPresentation from "@/components/VideoPresentation";
+import PlusInterventions from "@/components/PlusInterventions";
+
+const SITE = "https://www.puilletvitrerie.fr";
 
 function getVille(slug: string) {
   return villesVisibles().find((v) => v.slug === slug);
@@ -33,13 +37,29 @@ export default async function VillePage({ params }: { params: Promise<{ ville: s
   if (!v) notFound();
   const autres = villesVisibles().filter((x) => x.slug !== v.slug);
 
-  const jsonLd = {
+  const embedUrl = v.video?.youtube && `https://www.youtube-nocookie.com/embed/${v.video.youtube}?rel=0&playsinline=1`;
+
+  const service = {
     "@context": "https://schema.org",
     "@type": "Service",
     serviceType: "Vitrerie et miroiterie",
-    provider: { "@id": "https://www.puilletvitrerie.fr/#entreprise" },
+    provider: { "@id": `${SITE}/#entreprise` },
     areaServed: { "@type": "City", name: v.nom, postalCode: v.cp },
   };
+  const jsonLd = v.video
+    ? [
+        service,
+        {
+          "@context": "https://schema.org",
+          "@type": "VideoObject",
+          name: v.video.title,
+          description: v.video.title,
+          thumbnailUrl: `${SITE}${v.video.poster}`,
+          ...(v.video.src ? { contentUrl: `${SITE}${v.video.src}` } : { embedUrl }),
+          uploadDate: v.video.date,
+        },
+      ]
+    : service;
 
   return (
     <div style={{ background: "var(--color-bg)", color: "var(--color-ink)" }} className="px-5 md:px-14 py-12">
@@ -88,6 +108,16 @@ export default async function VillePage({ params }: { params: Promise<{ ville: s
             {v.photoGauche && (
               // eslint-disable-next-line @next/next/no-img-element
               <img src={v.photoGauche.src} alt={v.photoGauche.alt} loading="lazy" className="w-full rounded-2xl" style={{ aspectRatio: "4 / 3", objectFit: "cover", objectPosition: v.photoGauche.position }} />
+            )}
+            {/* Vidéo sous le texte : elle remplit la colonne de gauche, plus courte que celle des photos. */}
+            {v.video && (
+              <>
+                <h2 style={{ fontSize: 24, fontWeight: 800, margin: "0 0 14px" }}>Une intervention à {v.nom} en vidéo</h2>
+                <figure className="mx-auto max-w-[360px] md:max-w-[300px]">
+                  <VideoPresentation src={v.video.src} embedUrl={embedUrl} poster={v.video.poster} title={v.video.title} aspectRatio="9 / 16" />
+                  <figcaption style={{ padding: "12px 4px 0", fontSize: 15, lineHeight: 1.5, fontWeight: 700, textAlign: "center" }}>{v.video.title}</figcaption>
+                </figure>
+              </>
             )}
           </div>
           <div className="grid gap-4">
@@ -173,9 +203,18 @@ export default async function VillePage({ params }: { params: Promise<{ ville: s
             ))}
           </div>
         </div>
+      </div>
+
+      {/* Bas de page : comme sur la page Réalisations, les vidéos Instagram puis l'encadré des réseaux. */}
+      <div className={v.video ? "max-w-6xl mx-auto" : "max-w-4xl mx-auto"}>
+        {v.video && (
+          <div style={{ marginTop: 56 }}>
+            <PlusInterventions reels={v.video.autres} />
+          </div>
+        )}
 
         {/* Réseaux sociaux : même encadré que sur l'accueil */}
-        <div style={{ marginTop: 32, padding: "22px 22px", borderRadius: 18, background: "#fff", border: "1px solid var(--color-line)" }} className="flex flex-col gap-4">
+        <div style={{ marginTop: v.video ? 24 : 32, padding: "22px 22px", borderRadius: 18, background: "#fff", border: "1px solid var(--color-line)" }} className="flex flex-col gap-4">
           <div>
             <div style={{ fontWeight: 800, fontSize: 18 }}>Encore plus de vidéos</div>
             <div style={{ fontSize: 14, color: "var(--color-ink-soft)", marginTop: 4 }}>Retrouvez toutes mes interventions sur Instagram, TikTok et YouTube.</div>

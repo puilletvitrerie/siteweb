@@ -70,6 +70,7 @@ export default function Page() {
         { q: "Comment avoir un prix ?", a: "Envoyez une photo et les dimensions par WhatsApp, ou appelez le 06 50 44 06 73 : je me déplace gratuitement pour le devis si besoin." },
       ]}
       updated="2026-12-29"
+      autresVideos={["DbbbSo2IQ-7", "DcbOYhoo9LT", "DbWNGekK1LB"]}
       related={[
         { href: "/vitrine-cassee-lyon", label: "Vitrine de magasin cassée à Lyon" },
         { href: "/vitrier-urgence-lyon", label: "Vitrier en urgence à Lyon, 7j/7" },

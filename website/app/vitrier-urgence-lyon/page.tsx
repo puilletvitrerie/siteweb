@@ -24,6 +24,12 @@ export default function Page() {
         "Devis gratuit, et le prix du devis est le prix final.",
         "Assuré en responsabilité civile professionnelle et décennale (MAAF).",
       ]}
+      video={{
+        src: "/videos/vitre-cassee-pompiers-urgence.mp4",
+        poster: "/assets/services/vitre-cassee-pompiers-video.jpg",
+        title: "Remplacement en urgence d'une vitre cassée par les pompiers",
+        date: "2026-12-29",
+      }}
       sections={[
         {
           h2: "Comment se passe une intervention en urgence",
@@ -71,7 +77,8 @@ export default function Page() {
         { q: "Le devis est-il payant en urgence ?", a: "Non. Le devis est gratuit et le prix indiqué sur le devis est celui que vous payez. Vous pouvez aussi m'envoyer une photo et les dimensions pour avoir un prix plus vite." },
         { q: "Mon assurance peut-elle payer le remplacement ?", a: "Si votre contrat habitation comprend la garantie bris de glace, le remplacement peut être pris en charge ; seule la franchise reste généralement à votre charge. Je vous indique les démarches." },
       ]}
-      updated="2026-10-18"
+      updated="2026-12-29"
+      autresVideos={["DcbOYhoo9LT", "DbWNGekK1LB", "DdjinFqKpuG"]}
       related={[
         { href: "/remplacement-vitre-lyon", label: "Remplacement de vitre à Lyon" },
         { href: "/double-vitrage-lyon", label: "Remplacement de double vitrage à Lyon" },
