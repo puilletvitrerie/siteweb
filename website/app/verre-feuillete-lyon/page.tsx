@@ -81,7 +81,7 @@ export default function Page() {
         { q: "Existe-t-il du feuilleté décoratif ?", a: "Oui. Il existe du feuilleté imprimé, comme le modèle 200 que j'ai remplacé à l'identique sur une porte d'immeuble à Bourgoin-Jallieu." },
       ]}
       updated="2026-12-29"
-      autresVideos={["DdjinFqKpuG", "DcbOYhoo9LT", "DcRFiu0Im4O"]}
+      autresVideos={["DdjinFqKpuG", "Da7wbV2Ioz9", "DcbOYhoo9LT"]}
       related={[
         { href: "/vitrier/vaulx-en-velin", label: "Remise aux normes en feuilleté à Vaulx-en-Velin" },
         { href: "/vitrier-syndic-regie-lyon", label: "Vitrier pour syndics et régies" },
