@@ -24,6 +24,12 @@ export default function Page() {
         "Pose au mastic traditionnel sur les fenêtres anciennes en bois.",
         "Déplacement pour le devis gratuit, devis sans engagement.",
       ]}
+      video={{
+        src: "/videos/vitre-carreau-pose-au-mastic.mp4",
+        poster: "/assets/services/vitre-carreau-pose-au-mastic-video.jpg",
+        title: "Carreau fendu remplacé et posé au mastic traditionnel",
+        date: "2026-12-29",
+      }}
       sections={[
         {
           h2: "Ce que je remplace",
@@ -63,7 +69,7 @@ export default function Page() {
         { q: "Combien de temps faut-il ?", a: "Un simple vitrage est remplacé en moins de 2 heures en urgence. Un vitrage feuilleté, un double vitrage ou un miroir est fabriqué sur mesure et posé sous 24 à 72 heures." },
         { q: "Comment avoir un prix ?", a: "Envoyez une photo et les dimensions par WhatsApp, ou appelez le 06 50 44 06 73 : je me déplace gratuitement pour le devis si besoin." },
       ]}
-      updated="2026-10-18"
+      updated="2026-12-29"
       related={[
         { href: "/vitrine-cassee-lyon", label: "Vitrine de magasin cassée à Lyon" },
         { href: "/vitrier-urgence-lyon", label: "Vitrier en urgence à Lyon, 7j/7" },

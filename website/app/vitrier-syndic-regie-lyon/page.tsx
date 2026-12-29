@@ -24,6 +24,12 @@ export default function Page() {
         "Vitrage sur mesure (feuilleté, double vitrage) posé sous 24 à 72 h après accord.",
         "Assuré en responsabilité civile professionnelle et décennale (MAAF), attestation sur demande.",
       ]}
+      video={{
+        src: "/videos/bas-de-porte-immeuble-vitrage.mp4",
+        poster: "/assets/services/bas-de-porte-immeuble-vitrage-video.jpg",
+        title: "Vitrage cassé en bas d'une porte d'immeuble, remplacé sans changer la porte",
+        date: "2026-12-29",
+      }}
       sections={[
         {
           h2: "Comment se passe une intervention",
@@ -81,7 +87,7 @@ export default function Page() {
         { q: "Quels documents fournissez-vous ?", a: "Un devis détaillé (description, HT, TVA, TTC), puis une facture, édités sur un logiciel de facturation conforme. Mon attestation d'assurance RC professionnelle et décennale (MAAF) est disponible sur demande." },
         { q: "Un copropriétaire peut-il vous contacter directement ?", a: "Les vitrages des parties communes relèvent de la copropriété : c'est le syndic ou la régie qui me mandate. Un copropriétaire peut prévenir son gestionnaire avec une photo, et me recommander auprès de lui." },
       ]}
-      updated="2026-10-28"
+      updated="2026-12-29"
       related={[
         { href: "/remplacement-vitre-lyon", label: "Remplacement de vitre à Lyon" },
         { href: "/vitrier-urgence-lyon", label: "Vitrier en urgence à Lyon, 7j/7" },

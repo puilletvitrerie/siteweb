@@ -28,6 +28,12 @@ export default function Page() {
         { title: "Lyon 7e : miroir remplacé à l'identique dans un hall de copropriété", before: "/assets/services/miroir-hall-avant.jpg", after: "/assets/services/miroir-hall-apres.jpg" },
         { title: "Craponne : miroir convexe remplacé à l'identique", before: "/assets/services/miroir-convexe-avant.jpg", after: "/assets/services/miroir-convexe-apres.jpg" },
       ]}
+      video={{
+        src: "/videos/miroir-ascenseur-remplacement.mp4",
+        poster: "/assets/services/miroir-ascenseur-remplacement-video.jpg",
+        title: "Miroir d'ascenseur cassé : dépose des morceaux et pose du miroir neuf",
+        date: "2026-12-29",
+      }}
       sections={[
         {
           h2: "Pour quels espaces ?",
@@ -69,7 +75,7 @@ export default function Page() {
         { q: "Pouvez-vous découper le miroir autour d'une prise ou d'un robinet ?", a: "Oui. Les découpes et perçages sont prévus dès la prise de mesures, pour que le miroir s'ajuste parfaitement." },
         { q: "Intervenez-vous pour les copropriétés ?", a: "Oui. Je remplace les miroirs de hall et d'ascenseur pour le compte des syndics et des régies, avec un devis détaillé HT/TTC." },
       ]}
-      updated="2026-11-17"
+      updated="2026-12-29"
       related={[
         { href: "/vitrier/craponne", label: "Miroir convexe remplacé à Craponne" },
         { href: "/vitrier/lyon", label: "Chantiers réalisés à Lyon" },
