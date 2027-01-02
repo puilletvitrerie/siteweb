@@ -20,6 +20,8 @@ export type Ville = {
   // chaîne YouTube (`youtube`) quand le fichier contient une musique du commerce, interdite sur le site.
   // `autres` : vidéos Instagram montrées en bas de page sous « Voir plus d'interventions ».
   video?: { src?: string; youtube?: string; poster: string; title: string; date: string; autres: CodeReel[] };
+  // Deuxième vidéo d'un autre chantier de la même ville, affichée sous la première (jamais côte à côte).
+  video2?: { src: string; poster: string; title: string; date: string };
   // Texte explicatif en bas de page (titre + paragraphes), lié à un vrai chantier de la ville.
   texte?: { h2: string; p: string[]; liens?: { href: string; label: string }[] }[];
 };
@@ -60,7 +62,22 @@ export const VILLES: Ville[] = [
         ratio: 1005 / 1300,
         caption: "Meyzieu : vitrage de porte d'immeuble de 2,50 m × 90 cm remplacé en moins de 24 h",
       },
+      V("meyzieu-miroir-ascenseur", 1040 / 1300, "Meyzieu : miroir d'ascenseur cassé lors d'une bagarre, remplacé"),
+      V("meyzieu-carreau", 1040 / 1300, "Meyzieu : carreau cassé lors d'un déménagement, remplacé et posé au mastic traditionnel"),
     ],
+    video: {
+      src: "/videos/miroir-ascenseur-remplacement.mp4",
+      poster: "/assets/services/miroir-ascenseur-remplacement-video.jpg",
+      title: "Remplacement d'un miroir d'ascenseur à Meyzieu suite à une bagarre",
+      date: "2026-12-29",
+      autres: ["DcRFiu0Im4O", "DbWNGekK1LB", "Da7wbV2Ioz9"],
+    },
+    video2: {
+      src: "/videos/vitre-carreau-pose-au-mastic.mp4",
+      poster: "/assets/services/vitre-carreau-pose-au-mastic-video.jpg",
+      title: "Carreau cassé lors d'un déménagement à Meyzieu, remplacé et posé au mastic",
+      date: "2026-12-29",
+    },
   },
   {
     slug: "lyon",
@@ -514,7 +531,18 @@ export const VILLES: Ville[] = [
     intro:
       "J'interviens à Vénissieux pour les particuliers, les commerces et les copropriétés, notamment pour les syndics et les régies : portes d'immeuble vandalisées, vitrages de parties communes, vitrines, miroirs. Je me rends sur place en autonomie et j'envoie un devis détaillé HT/TTC.",
     voisines: ["Lyon 8e", "Saint-Fons", "Saint-Priest", "Bron", "Corbas", "Feyzin"],
-    chantiers: [V("venissieux-miroir-ascenseur", 1040 / 1300, "Vénissieux : miroir de cabine d'ascenseur remplacé")],
+    chantiers: [
+      V("venissieux-porte-1", 1040 / 1576, "Vénissieux : vitrage feuilleté cassé en bas d'une porte d'immeuble, remplacé"),
+      V("venissieux-porte-2", 1040 / 1300, "Vénissieux : autre bas de porte d'immeuble, vitrage feuilleté remplacé (avant vu de dehors, après vu du hall)"),
+      V("venissieux-miroir-ascenseur", 1040 / 1300, "Vénissieux : miroir de cabine d'ascenseur remplacé"),
+    ],
+    video: {
+      src: "/videos/bas-de-porte-immeuble-vitrage.mp4",
+      poster: "/assets/services/bas-de-porte-immeuble-vitrage-video.jpg",
+      title: "Remplacement d'un vitrage feuilleté en bas d'une porte d'immeuble à Vénissieux",
+      date: "2026-12-29",
+      autres: ["DdjinFqKpuG", "DcbOYhoo9LT", "DbbbSo2IQ-7"],
+    },
   },
   {
     slug: "saint-priest",
