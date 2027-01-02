@@ -58,6 +58,19 @@ export default async function VillePage({ params }: { params: Promise<{ ville: s
           ...(v.video.src ? { contentUrl: `${SITE}${v.video.src}` } : { embedUrl }),
           uploadDate: v.video.date,
         },
+        ...(v.video2
+          ? [
+              {
+                "@context": "https://schema.org",
+                "@type": "VideoObject",
+                name: v.video2.title,
+                description: v.video2.title,
+                thumbnailUrl: `${SITE}${v.video2.poster}`,
+                contentUrl: `${SITE}${v.video2.src}`,
+                uploadDate: v.video2.date,
+              },
+            ]
+          : []),
       ]
     : service;
 
@@ -112,11 +125,17 @@ export default async function VillePage({ params }: { params: Promise<{ ville: s
             {/* Vidéo sous le texte : elle remplit la colonne de gauche, plus courte que celle des photos. */}
             {v.video && (
               <>
-                <h2 id="video" style={{ fontSize: 24, fontWeight: 800, margin: "0 0 14px", scrollMarginTop: 160 }}>Une intervention à {v.nom} en vidéo</h2>
+                <h2 id="video" style={{ fontSize: 24, fontWeight: 800, margin: "0 0 14px", scrollMarginTop: 160 }}>{v.video2 ? `Mes interventions à ${v.nom} en vidéo` : `Une intervention à ${v.nom} en vidéo`}</h2>
                 <figure className="mx-auto max-w-[360px] md:max-w-[300px]">
                   <VideoPresentation src={v.video.src} embedUrl={embedUrl} poster={v.video.poster} title={v.video.title} aspectRatio="9 / 16" />
                   <figcaption style={{ padding: "12px 4px 0", fontSize: 15, lineHeight: 1.5, fontWeight: 700, textAlign: "center" }}>{v.video.title}</figcaption>
                 </figure>
+                {v.video2 && (
+                  <figure className="mx-auto max-w-[360px] md:max-w-[300px]" style={{ marginTop: 28 }}>
+                    <VideoPresentation src={v.video2.src} poster={v.video2.poster} title={v.video2.title} aspectRatio="9 / 16" />
+                    <figcaption style={{ padding: "12px 4px 0", fontSize: 15, lineHeight: 1.5, fontWeight: 700, textAlign: "center" }}>{v.video2.title}</figcaption>
+                  </figure>
+                )}
               </>
             )}
           </div>
